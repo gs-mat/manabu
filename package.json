@@ -1,0 +1,37 @@
+{
+  "name": "manabu",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 8441 --strictPort",
+    "test": "vitest run",
+    "contenuti": "node scripts/importa-kakikata.mjs",
+    "font": "node scripts/font.mjs",
+    "icone": "node scripts/icone.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "dexie": "^4.4.7",
+    "lucide-react": "^1.93.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "ts-fsrs": "^6.0.1",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@fontsource/klee-one": "^5.3.2",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "sharp": "^0.35.6",
+    "subset-font": "^2.10.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}

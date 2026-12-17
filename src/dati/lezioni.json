@@ -1,0 +1,3783 @@
+[
+ {
+  "id": "h1",
+  "t": "Vocali e riga K",
+  "kana": "あいうえおかきくけこ",
+  "intro": "Le cinque vocali sono la base di tutto: ogni altro segno è consonante + vocale, e si leggono come in italiano. Poi la riga K: ka, ki, ku, ke, ko.",
+  "mission": "Su un foglio scrivi le dieci sillabe di oggi in ordine, dicendole ad alta voce.",
+  "tp": 1
+ },
+ {
+  "id": "h2",
+  "t": "Righe S e T",
+  "kana": "さしすせそたちつてと",
+  "intro": "Tre eccezioni da ricordare: し si legge «shi», ち «chi» (come «ci» in «cielo»), つ «tsu» (la «z» di «pizza» con una «u» breve).",
+  "mission": "Quando vedi un menù giapponese, cerca すし: tra poco saprai leggerlo da solo.",
+  "tp": 1
+ },
+ {
+  "id": "h3",
+  "t": "Righe N e H",
+  "kana": "なにぬねのはひふへほ",
+  "intro": "ぬ e ね finiscono con un piccolo anello. ふ si legge «fu», con le labbra appena socchiuse.",
+  "mission": "Scrivi ねこ (gatto) e いぬ (cane) in grande, curando gli anelli.",
+  "tp": 1
+ },
+ {
+  "id": "h4",
+  "t": "Righe M e Y",
+  "kana": "まみむめもやゆよ",
+  "intro": "La riga Y ha solo tre segni: や, ゆ, よ. め e ぬ si confondono: め non ha l'anello finale.",
+  "mission": "Leggi ad alta voce la tabella dalla A alla Y, riga per riga.",
+  "tp": 1
+ },
+ {
+  "id": "h5",
+  "t": "Riga R, W e ん",
+  "kana": "らりるれろわをん",
+  "intro": "La «r» giapponese è un tocco leggero della lingua, a metà tra «r» e «l». を si pronuncia «o» e si usa quasi solo come particella. ん è l'unico suono fatto di sola consonante.",
+  "mission": "Hai finito gli hiragana base! Scrivi tutta la tabella a memoria su un foglio e controlla con l'app.",
+  "tp": 1
+ },
+ {
+  "id": "hc1",
+  "t": "Verifica: hiragana base",
+  "check": true,
+  "intro": "Tutti i 46 hiragana base, mescolati. Serve almeno l'80%: se non ci arrivi, l'app ti dice quali lezioni ripetere.",
+  "tp": 1
+ },
+ {
+  "id": "h6",
+  "t": "Dakuten: G e Z",
+  "kana": "がぎぐげござじずぜぞ",
+  "dk": true,
+  "intro": "Il dakuten ゛ (due trattini in alto a destra, scritti per ultimi) rende il suono «sonoro»: k → g, s → z. じ si legge «ji», come «gi» in «giro». Non sono segni nuovi: è il segno che conosci più due trattini.",
+  "mission": "Cerca un manga e trova tre effetti sonori con il dakuten.",
+  "tp": 1
+ },
+ {
+  "id": "h7",
+  "t": "Dakuten: D e B, handakuten: P",
+  "kana": "だぢづでどばびぶべぼぱぴぷぺぽ",
+  "dk": true,
+  "intro": "Con il dakuten t → d e h → b. Il cerchietto ゜ (handakuten) trasforma h → p. ぢ e づ sono rari: «ji» e «zu» si scrivono quasi sempre じ e ず.",
+  "mission": "Scrivi a memoria la riga di は con tutte e tre le versioni: は ば ぱ.",
+  "tp": 1
+ },
+ {
+  "id": "h8",
+  "t": "I segni piccoli",
+  "kana": "っゃゅょ",
+  "intro": "っ piccolo raddoppia la consonante dopo: きって = «kitte». ゃゅょ piccoli si fondono con il segno prima: き + ゃ = きゃ «kya», し + ゃ = しゃ «sha».",
+  "mission": "Leggi ad alta voce: きゃ, しゅ, ちょ, きって. Poi controlla con l'audio dell'app.",
+  "tp": 1
+ },
+ {
+  "id": "hc2",
+  "t": "Verifica: tutti gli hiragana",
+  "check": true,
+  "intro": "Tutti gli hiragana, con dakuten e segni piccoli, più le prime parole. Se passi, si parte con i katakana.",
+  "tp": 1
+ },
+ {
+  "id": "k1",
+  "t": "Katakana: vocali, riga K e ー",
+  "kana": "アイウエオカキクケコー",
+  "intro": "Stessi suoni degli hiragana, ma forme dritte e spigolose: servono per le parole straniere e per molte onomatopee. ー allunga la vocale prima: ケーキ = «keeki».",
+  "mission": "Guarda come un letterer giapponese disegna ー in un effetto sonoro: a volte è lunghissimo.",
+  "tp": 1
+ },
+ {
+  "id": "k2",
+  "t": "Katakana: righe S e T",
+  "kana": "サシスセソタチツテト",
+  "intro": "La coppia più famosa da confondere: シ (shi) ha i trattini quasi orizzontali e l'ultimo tratto sale dal basso; ツ (tsu) li ha verticali e l'ultimo tratto scende dall'alto.",
+  "mission": "Scrivi シ e ツ dieci volte, alternandoli.",
+  "tp": 1
+ },
+ {
+  "id": "k3",
+  "t": "Katakana: righe N e H",
+  "kana": "ナニヌネノハヒフヘホ",
+  "intro": "ヘ è identico a へ. ヌ somiglia a ス, ma ha un trattino in più che lo attraversa.",
+  "mission": "コーヒー: scrivila con il trattino lungo ben dritto.",
+  "tp": 1
+ },
+ {
+  "id": "k4",
+  "t": "Katakana: righe M e Y",
+  "kana": "マミムメモヤユヨ",
+  "intro": "マ e ア si somigliano: ア ha il secondo tratto lungo verso il basso a sinistra. ミ sono tre trattini, come «tre» (三).",
+  "mission": "アニメ: ora sai scrivere la parola che ti ha portato qui.",
+  "tp": 1
+ },
+ {
+  "id": "k5",
+  "t": "Katakana: riga R, W e ン",
+  "kana": "ラリルレロワヲン",
+  "intro": "ン e ソ: in ン l'ultimo tratto sale da sinistra verso destra; in ソ scende dall'alto. ロ è un quadrato in tre tratti.",
+  "mission": "ワンワン è l'abbaiare del cane. Disegnalo come faresti in una tavola.",
+  "tp": 1
+ },
+ {
+  "id": "kc1",
+  "t": "Verifica: katakana base",
+  "check": true,
+  "intro": "I katakana base mescolati, compreso ー.",
+  "tp": 1
+ },
+ {
+  "id": "k6",
+  "t": "Katakana: G e Z",
+  "kana": "ガギグゲゴザジズゼゾ",
+  "dk": true,
+  "intro": "Stesse regole degli hiragana. Molti effetti «pesanti» usano il dakuten: ゴゴゴ, ザワザワ.",
+  "mission": "マンガ: scrivila in grande, come un titolo.",
+  "tp": 1
+ },
+ {
+  "id": "k7",
+  "t": "Katakana: D, B e P",
+  "kana": "ダヂヅデドバビブベボパピプペポ",
+  "dk": true,
+  "intro": "ドーン, バーン, ピカッ: con questa lezione entrano gli effetti più rumorosi dei manga.",
+  "mission": "Disegna ドーン come effetto sonoro, con il tuo stile da letterer.",
+  "tp": 1
+ },
+ {
+  "id": "k8",
+  "t": "Katakana piccoli",
+  "kana": "ッャュョ",
+  "intro": "ッ piccolo è ovunque negli effetti sonori: indica uno stop secco (ピカッ, ガタッ). ャュョ piccoli funzionano come negli hiragana.",
+  "mission": "Cerca in un manga tre effetti sonori che finiscono con ッ.",
+  "tp": 1
+ },
+ {
+  "id": "kc2",
+  "t": "Verifica finale tappa 1",
+  "check": true,
+  "intro": "Hiragana e katakana mescolati, con le parole. Se passi, hai completato le fondamenta!",
+  "tp": 1
+ },
+ {
+  "id": "t2-1",
+  "tp": 2,
+  "t": "Saluti e cortesia",
+  "intro": "Le frasi che userai ogni giorno. Il giapponese ha un registro cortese (con gli sconosciuti, al lavoro) e uno informale (amici, famiglia): qui partiamo da quello cortese.",
+  "v": [
+   [
+    "おはよう ございます",
+    "buongiorno (di mattina)"
+   ],
+   [
+    "こんにちは",
+    "buongiorno, salve"
+   ],
+   [
+    "こんばんは",
+    "buonasera"
+   ],
+   [
+    "さようなら",
+    "arrivederci"
+   ],
+   [
+    "おやすみなさい",
+    "buonanotte"
+   ],
+   [
+    "ありがとう ございます",
+    "grazie (cortese)"
+   ],
+   [
+    "すみません",
+    "mi scusi; scusi"
+   ],
+   [
+    "いただきます",
+    "si dice prima di mangiare"
+   ]
+  ],
+  "kj": [],
+  "g": {
+   "t": "Saluti: tre cose da sapere",
+   "h": "<b>こんにちは</b> e <b>こんばんは</b> si scrivono con は ma si leggono «wa»: è un'antica particella. <b>ございます</b> rende la frase più cortese: ありがとう tra amici, ありがとう ございます con tutti gli altri. <b>すみません</b> vale «mi scusi», «permesso» e anche «grazie per il disturbo».",
+   "ex": [
+    [
+     "せんせい、おはよう ございます。",
+     "Buongiorno, professore."
+    ],
+    [
+     "どうも ありがとう ございます。",
+     "Grazie mille."
+    ],
+    [
+     "すみません、トイレは どこですか。",
+     "Mi scusi, dov'è il bagno?"
+    ],
+    [
+     "いただきます。",
+     "(prima di mangiare) Buon appetito."
+    ],
+    [
+     "おやすみなさい。",
+     "Buonanotte."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "Sono le 8 di mattina ed entri in ufficio. Dici:",
+    "おはよう ございます",
+    "こんばんは",
+    "おやすみなさい",
+    "Si usa la mattina, fino a circa le 10."
+   ],
+   [
+    "Alle 20 incontri un vicino. Dici:",
+    "こんばんは",
+    "こんにちは",
+    "おはよう ございます",
+    "こんばんは è il saluto della sera."
+   ],
+   [
+    "Come si legge la は finale di こんにちは?",
+    "wa",
+    "ha",
+    "ho",
+    "In こんにちは e こんばんは la は si legge «wa»."
+   ],
+   [
+    "Ringrazi un cliente in modo cortese:",
+    "ありがとう ございます",
+    "ありがとう",
+    "すみません",
+    "ございます aggiunge cortesia."
+   ]
+  ],
+  "mission": "In modalità vocale chiedi a Claude: «Fammi un role-play in giapponese: ci incontriamo in tre momenti della giornata». Rispondi con il saluto giusto."
+ },
+ {
+  "id": "t2-2",
+  "tp": 2,
+  "t": "Presentarsi: は e です",
+  "intro": "La prima frase vera: «Io sono…». E i primi tre kanji: persona, giorno/sole e libro/origine. Insieme formano 日本人, «giapponese».",
+  "v": [
+   [
+    "わたし",
+    "io"
+   ],
+   [
+    "なまえ",
+    "nome"
+   ],
+   [
+    "イタリア{人|じん}",
+    "italiano (persona)"
+   ],
+   [
+    "{日本人|にほんじん}",
+    "giapponese (persona)"
+   ],
+   [
+    "{日本|にほん}",
+    "Giappone"
+   ],
+   [
+    "がくせい",
+    "studente"
+   ],
+   [
+    "かいしゃいん",
+    "impiegato"
+   ],
+   [
+    "はじめまして",
+    "piacere (primo incontro)"
+   ]
+  ],
+  "kj": [
+   "人",
+   "日",
+   "本"
+  ],
+  "g": {
+   "t": "X は Y です",
+   "h": "<b>は</b> (si legge «wa») indica l'argomento: «quanto a X…». <b>です</b> chiude la frase in modo cortese: «è, sono». Per il negativo: <b>じゃ ありません</b>. Per fare una domanda basta aggiungere <b>か</b> alla fine: niente punto di domanda, niente inversione.",
+   "ex": [
+    [
+     "わたしは マルコです。",
+     "Io sono Marco.",
+     "わたし/は/マルコ/です"
+    ],
+    [
+     "わたしは イタリア{人|じん}です。",
+     "Sono italiano.",
+     "わたし/は/イタリア{人|じん}/です"
+    ],
+    [
+     "たなかさんは {日本人|にほんじん}ですか。",
+     "Il signor Tanaka è giapponese?",
+     "たなかさん/は/{日本人|にほんじん}/です/か"
+    ],
+    [
+     "わたしは がくせいじゃ ありません。",
+     "Non sono uno studente."
+    ],
+    [
+     "はじめまして。マルコです。よろしく おねがいします。",
+     "Piacere, sono Marco. Molto lieto."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "わたし＿ マルコです。",
+    "は",
+    "を",
+    "か",
+    "は segna l'argomento della frase."
+   ],
+   [
+    "Trasforma in domanda: たなかさんは {日本人|にほんじん}です＿。",
+    "か",
+    "は",
+    "ね",
+    "In giapponese la domanda si fa aggiungendo か."
+   ],
+   [
+    "«Non sono giapponese»",
+    "{日本人|にほんじん}じゃ ありません",
+    "{日本人|にほんじん}です",
+    "{日本人|にほんじん}ですか",
+    "Negativo di です: じゃ ありません."
+   ],
+   [
+    "Al primo incontro dici:",
+    "はじめまして",
+    "おやすみなさい",
+    "いただきます",
+    "はじめまして = «piacere», solo la prima volta."
+   ]
+  ],
+  "mission": "Presentati a Claude in modalità vocale: はじめまして、nome、イタリア人です、よろしく おねがいします."
+ },
+ {
+  "id": "t2-3",
+  "tp": 2,
+  "t": "Numeri da 1 a 10",
+  "intro": "I numeri sono kanji semplicissimi: i primi tre sono proprio uno, due e tre trattini.",
+  "v": [
+   [
+    "いち",
+    "uno"
+   ],
+   [
+    "に",
+    "due"
+   ],
+   [
+    "さん",
+    "tre"
+   ],
+   [
+    "よん",
+    "quattro"
+   ],
+   [
+    "ご",
+    "cinque"
+   ],
+   [
+    "ろく",
+    "sei"
+   ],
+   [
+    "なな",
+    "sette"
+   ],
+   [
+    "はち",
+    "otto"
+   ],
+   [
+    "きゅう",
+    "nove"
+   ],
+   [
+    "じゅう",
+    "dieci"
+   ]
+  ],
+  "kj": [
+   "一",
+   "二",
+   "三",
+   "四",
+   "五"
+  ],
+  "g": {
+   "t": "Contare",
+   "h": "Tre numeri hanno due letture: 4 = <b>よん</b> o し, 7 = <b>なな</b> o しち, 9 = <b>きゅう</b> o く. Da soli si usano di solito よん, なな, きゅう: し suona come «morte», e il 4 porta sfortuna. Zero si dice <b>ゼロ</b> (o れい).",
+   "ex": [
+    [
+     "{一|いち}、{二|に}、{三|さん}、{四|よん}、{五|ご}。",
+     "Uno, due, tre, quattro, cinque."
+    ],
+    [
+     "でんわばんごうは なんばんですか。",
+     "Qual è il numero di telefono?"
+    ],
+    [
+     "{三|さん}ばんです。",
+     "È il numero tre."
+    ],
+    [
+     "{四|よん}ばんです。",
+     "È il numero quattro."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "Come si dice 4, di solito?",
+    "よん",
+    "ご",
+    "ろく",
+    "よん è la lettura più usata da sola."
+   ],
+   [
+    "Come si dice 7?",
+    "なな",
+    "はち",
+    "ろく",
+    "なな (o しち)."
+   ],
+   [
+    "Come si dice 9?",
+    "きゅう",
+    "く",
+    "じゅう",
+    "Da solo si dice きゅう; く si usa in alcune parole, come le ore."
+   ],
+   [
+    "Quanto vale {三|さん}?",
+    "3",
+    "2",
+    "5",
+    "三 sono tre trattini."
+   ]
+  ],
+  "mission": "Conta da 1 a 10 ad alta voce mentre fai le scale o lavi i piatti, per tre giorni."
+ },
+ {
+  "id": "t2-4",
+  "tp": 2,
+  "t": "Fino a 100 e l'età",
+  "intro": "Con dieci numeri arrivi a 99: si combinano come mattoncini. In più, come dire quanti anni hai.",
+  "v": [
+   [
+    "じゅういち",
+    "undici"
+   ],
+   [
+    "にじゅう",
+    "venti"
+   ],
+   [
+    "さんじゅう",
+    "trenta"
+   ],
+   [
+    "ひゃく",
+    "cento"
+   ],
+   [
+    "～さい",
+    "... anni (età)"
+   ],
+   [
+    "なんさい",
+    "quanti anni?"
+   ],
+   [
+    "はたち",
+    "vent'anni (età)"
+   ]
+  ],
+  "kj": [
+   "六",
+   "七",
+   "八",
+   "九",
+   "十"
+  ],
+  "g": {
+   "t": "Decine ed età",
+   "h": "Le decine si costruiscono: <b>に + じゅう</b> = 20, <b>にじゅう + ご</b> = 25. L'età si dice con <b>～さい</b>: さんじゅうごさい = 35 anni. Eccezione: 20 anni si dice <b>はたち</b>. Domanda: <b>なんさいですか</b>, più cortese <b>おいくつですか</b>.",
+   "ex": [
+    [
+     "わたしは {三十五|さんじゅうご}さいです。",
+     "Ho 35 anni.",
+     "わたし/は/{三十五|さんじゅうご}さい/です"
+    ],
+    [
+     "たなかさんは なんさいですか。",
+     "Quanti anni ha il signor Tanaka?"
+    ],
+    [
+     "{十一|じゅういち}、{十二|じゅうに}、{十三|じゅうさん}。",
+     "Undici, dodici, tredici."
+    ],
+    [
+     "{九十九|きゅうじゅうきゅう}。",
+     "Novantanove."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "48 si dice:",
+    "よんじゅうはち",
+    "はちじゅうよん",
+    "よんはち",
+    "Prima le decine (よん+じゅう), poi le unità (はち)."
+   ],
+   [
+    "Che numero è さんじゅうろく?",
+    "36",
+    "63",
+    "306",
+    "さん+じゅう = 30, più ろく = 6."
+   ],
+   [
+    "«Ho vent'anni»",
+    "はたちです",
+    "にじゅうさいです",
+    "にさいです",
+    "20 anni è un'eccezione: はたち."
+   ],
+   [
+    "Quanto vale {八十|はちじゅう}?",
+    "80",
+    "18",
+    "8",
+    "八 (8) + 十 (10) = ottanta."
+   ]
+  ],
+  "mission": "Chiedi a Claude in modalità vocale: «Dettami 10 numeri tra 1 e 99 in giapponese» e scrivili in cifre."
+ },
+ {
+  "id": "t2-5",
+  "tp": 2,
+  "t": "Questo, quello: これ それ あれ",
+  "intro": "Per indicare le cose il giapponese ha tre distanze, non due.",
+  "v": [
+   [
+    "これ",
+    "questo (vicino a me)"
+   ],
+   [
+    "それ",
+    "quello (vicino a te)"
+   ],
+   [
+    "あれ",
+    "quello là (lontano)"
+   ],
+   [
+    "どれ",
+    "quale?"
+   ],
+   [
+    "{本|ほん}",
+    "libro"
+   ],
+   [
+    "ペン",
+    "penna"
+   ],
+   [
+    "かさ",
+    "ombrello"
+   ],
+   [
+    "とけい",
+    "orologio"
+   ],
+   [
+    "しんぶん",
+    "giornale"
+   ]
+  ],
+  "kj": [
+   "何"
+  ],
+  "g": {
+   "t": "これは 何ですか",
+   "h": "<b>これ</b> = vicino a chi parla, <b>それ</b> = vicino a chi ascolta, <b>あれ</b> = lontano da entrambi. <b>何</b> si legge なん davanti a です: <b>これは 何ですか</b> = «che cos'è?». Risposte: <b>はい、そうです</b> (sì, è così) / <b>いいえ、ちがいます</b> (no, non è così).",
+   "ex": [
+    [
+     "これは {本|ほん}です。",
+     "Questo è un libro.",
+     "これ/は/{本|ほん}/です"
+    ],
+    [
+     "それは {何|なん}ですか。",
+     "Che cos'è quello (vicino a te)?",
+     "それ/は/{何|なん}/です/か"
+    ],
+    [
+     "あれは とけいですか。",
+     "Quello laggiù è un orologio?"
+    ],
+    [
+     "はい、そうです。",
+     "Sì, esatto."
+    ],
+    [
+     "いいえ、ちがいます。",
+     "No, non è così."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "Indichi una montagna lontana. Dici:",
+    "あれ",
+    "これ",
+    "それ",
+    "あれ = lontano da entrambi."
+   ],
+   [
+    "Indichi la penna che il tuo amico ha in mano:",
+    "それ",
+    "これ",
+    "あれ",
+    "それ = vicino a chi ascolta."
+   ],
+   [
+    "これは ＿ですか。 (che cosa?)",
+    "{何|なん}",
+    "だれ",
+    "どこ",
+    "何 davanti a です si legge なん."
+   ],
+   [
+    "Risposta negativa cortese:",
+    "いいえ、ちがいます",
+    "はい、そうです",
+    "いただきます",
+    "ちがいます = «è diverso, non è così»."
+   ]
+  ],
+  "mission": "Guardati intorno e di' ad alta voce cinque frasi con これ/それ/あれ."
+ },
+ {
+  "id": "t2-6",
+  "tp": 2,
+  "t": "Di chi è? La particella の",
+  "intro": "の collega due nomi: il mio libro, una macchina giapponese. Più tre kanji di persone.",
+  "v": [
+   [
+    "だれ",
+    "chi?"
+   ],
+   [
+    "ともだち",
+    "amico"
+   ],
+   [
+    "せんせい",
+    "insegnante"
+   ],
+   [
+    "かいしゃ",
+    "azienda, ufficio"
+   ],
+   [
+    "{男|おとこ}の{人|ひと}",
+    "uomo"
+   ],
+   [
+    "{女|おんな}の{人|ひと}",
+    "donna"
+   ],
+   [
+    "{子|こ}ども",
+    "bambino"
+   ],
+   [
+    "かばん",
+    "borsa"
+   ]
+  ],
+  "kj": [
+   "男",
+   "女",
+   "子"
+  ],
+  "g": {
+   "t": "A の B",
+   "h": "<b>A の B</b> = «B di A»: <b>わたしの かさ</b> = il mio ombrello, <b>{日本|にほん}の くるま</b> = un'auto giapponese. Attenzione: l'ordine è al contrario dell'italiano. <b>だれの ですか</b> = «di chi è?». Davanti a un nome, «questo/quel» diventano <b>この, その, あの</b>.",
+   "ex": [
+    [
+     "これは わたしの かさです。",
+     "Questo è il mio ombrello.",
+     "これ/は/わたし/の/かさ/です"
+    ],
+    [
+     "それは だれの かばんですか。",
+     "Di chi è quella borsa?",
+     "それ/は/だれ/の/かばん/です/か"
+    ],
+    [
+     "マルコさんの です。",
+     "È di Marco."
+    ],
+    [
+     "あの {男|おとこ}の{人|ひと}は だれですか。",
+     "Chi è quell'uomo?"
+    ],
+    [
+     "やまださんは がっこうの せんせいです。",
+     "La signora Yamada è un'insegnante della scuola."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "わたし＿ ほん (il mio libro)",
+    "の",
+    "は",
+    "か",
+    "の lega chi possiede a cosa è posseduto."
+   ],
+   [
+    "«Di chi è?»",
+    "だれの ですか",
+    "{何|なん}ですか",
+    "どこですか",
+    "だれ = chi, だれの = di chi."
+   ],
+   [
+    "«quel bambino» (lontano):",
+    "あの {子|こ}",
+    "あれ {子|こ}",
+    "あれの {子|こ}",
+    "Davanti a un nome si usa あの, non あれ."
+   ],
+   [
+    "Che cosa significa {女|おんな}の{人|ひと}?",
+    "donna",
+    "uomo",
+    "bambino",
+    "女 = donna."
+   ]
+  ],
+  "mission": "Scrivi a mano tre frasi su oggetti di casa: «これは わたしの … です»."
+ },
+ {
+  "id": "t2-7",
+  "tp": 2,
+  "t": "Che ore sono?",
+  "intro": "Ore e minuti, con qualche lettura irregolare da imparare a memoria.",
+  "v": [
+   [
+    "いま",
+    "adesso"
+   ],
+   [
+    "なんじ",
+    "che ora?"
+   ],
+   [
+    "～じ",
+    "... in punto (ora)"
+   ],
+   [
+    "～ふん・ぷん",
+    "... minuti"
+   ],
+   [
+    "はん",
+    "e mezza"
+   ],
+   [
+    "ごぜん",
+    "del mattino (a.m.)"
+   ],
+   [
+    "ごご",
+    "del pomeriggio (p.m.)"
+   ]
+  ],
+  "kj": [
+   "時",
+   "分",
+   "半"
+  ],
+  "g": {
+   "t": "L'ora: ～時 ～分",
+   "h": "Ore: いちじ, にじ, さんじ, <b>よじ</b> (non よんじ), ごじ, ろくじ, <b>しちじ</b>, はちじ, <b>くじ</b> (non きゅうじ), じゅうじ… Minuti ogni cinque: ごふん, <b>じゅっぷん</b>, じゅうごふん, にじゅっぷん, さんじゅっぷん = <b>はん</b> (mezza). Domanda: <b>いま なんじですか</b>.",
+   "ex": [
+    [
+     "いま なんじですか。",
+     "Che ore sono adesso?"
+    ],
+    [
+     "{三時|さんじ}です。",
+     "Sono le tre."
+    ],
+    [
+     "{四時半|よじはん}です。",
+     "Sono le quattro e mezza.",
+     "{四時|よじ}/{半|はん}/です"
+    ],
+    [
+     "{九時|くじ} {十分|じゅっぷん}です。",
+     "Sono le nove e dieci."
+    ],
+    [
+     "ごご {七時|しちじ}です。",
+     "Sono le sette di sera."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "Le 4:00 si dicono:",
+    "よじ",
+    "よんじ",
+    "しじ",
+    "Eccezione: よじ."
+   ],
+   [
+    "Le 9:00 si dicono:",
+    "くじ",
+    "きゅうじ",
+    "ここのじ",
+    "Per l'ora si usa く: くじ."
+   ],
+   [
+    "10 minuti:",
+    "じゅっぷん",
+    "じゅうふん",
+    "じゅうぷん",
+    "じゅっぷん: la «u» cade e la consonante raddoppia."
+   ],
+   [
+    "{半|はん} significa:",
+    "e mezza",
+    "meno un quarto",
+    "in punto",
+    "半 = metà."
+   ]
+  ],
+  "mission": "Per tre giorni, ogni volta che guardi l'orologio, di' l'ora in giapponese."
+ },
+ {
+  "id": "t2-8",
+  "tp": 2,
+  "t": "Giorni della settimana (1)",
+  "intro": "I giorni della settimana prendono il nome da luna, fuoco, acqua, albero, oro, terra e sole.",
+  "v": [
+   [
+    "{月曜日|げつようび}",
+    "lunedì"
+   ],
+   [
+    "{火曜日|かようび}",
+    "martedì"
+   ],
+   [
+    "{水曜日|すいようび}",
+    "mercoledì"
+   ],
+   [
+    "きょう",
+    "oggi"
+   ],
+   [
+    "あした",
+    "domani"
+   ],
+   [
+    "きのう",
+    "ieri"
+   ],
+   [
+    "なんようび",
+    "che giorno (della settimana)?"
+   ],
+   [
+    "{水|みず}",
+    "acqua"
+   ]
+  ],
+  "kj": [
+   "月",
+   "火",
+   "水"
+  ],
+  "g": {
+   "t": "～曜日 e でした",
+   "h": "<b>曜日</b> (ようび) = giorno della settimana. Per il passato di です si usa <b>でした</b>: きのうは {月曜日|げつようび}でした = ieri era lunedì. Ogni kanji ha più letture: 月 si legge げつ in げつようび, ma つき da solo (luna).",
+   "ex": [
+    [
+     "きょうは {月曜日|げつようび}です。",
+     "Oggi è lunedì.",
+     "きょう/は/{月曜日|げつようび}/です"
+    ],
+    [
+     "あしたは {火曜日|かようび}です。",
+     "Domani è martedì."
+    ],
+    [
+     "きのうは なんようびでしたか。",
+     "Che giorno era ieri?"
+    ],
+    [
+     "{水曜日|すいようび}でした。",
+     "Era mercoledì."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "Lunedì:",
+    "{月曜日|げつようび}",
+    "{火曜日|かようび}",
+    "{水曜日|すいようび}",
+    "月 = luna."
+   ],
+   [
+    "«Ieri»",
+    "きのう",
+    "きょう",
+    "あした",
+    "きのう = ieri, きょう = oggi, あした = domani."
+   ],
+   [
+    "Passato di です:",
+    "でした",
+    "ました",
+    "ですた",
+    "です → でした."
+   ],
+   [
+    "{火|ひ} significa:",
+    "fuoco",
+    "acqua",
+    "luna",
+    "火 = fuoco."
+   ]
+  ],
+  "mission": "Scrivi a mano il giorno di oggi in giapponese su un post-it e attaccalo alla scrivania."
+ },
+ {
+  "id": "t2-9",
+  "tp": 2,
+  "t": "Giorni della settimana (2)",
+  "intro": "Completiamo la settimana e impariamo と, «e» tra due nomi.",
+  "v": [
+   [
+    "{木曜日|もくようび}",
+    "giovedì"
+   ],
+   [
+    "{金曜日|きんようび}",
+    "venerdì"
+   ],
+   [
+    "{土曜日|どようび}",
+    "sabato"
+   ],
+   [
+    "{日曜日|にちようび}",
+    "domenica"
+   ],
+   [
+    "しゅうまつ",
+    "fine settimana"
+   ],
+   [
+    "やすみ",
+    "giorno libero, vacanza"
+   ],
+   [
+    "おかね",
+    "soldi"
+   ],
+   [
+    "{木|き}",
+    "albero"
+   ]
+  ],
+  "kj": [
+   "木",
+   "金",
+   "土"
+  ],
+  "g": {
+   "t": "A と B",
+   "h": "<b>と</b> unisce due nomi: «A e B». Solo tra nomi: non si usa per unire frasi. <b>{金|かね}</b> da solo vuol dire soldi, e si dice quasi sempre con la お cortese: <b>おかね</b>.",
+   "ex": [
+    [
+     "{土曜日|どようび}と {日曜日|にちようび}は やすみです。",
+     "Sabato e domenica sono giorni liberi.",
+     "{土曜日|どようび}/と/{日曜日|にちようび}/は/やすみ/です"
+    ],
+    [
+     "{木曜日|もくようび}と {金曜日|きんようび}は しごとです。",
+     "Giovedì e venerdì lavoro."
+    ],
+    [
+     "{日曜日|にちようび}は やすみですか。",
+     "La domenica è giorno libero?"
+    ],
+    [
+     "あの {木|き}は おおきいです。",
+     "Quell'albero è grande."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "Venerdì:",
+    "{金曜日|きんようび}",
+    "{木曜日|もくようび}",
+    "{土曜日|どようび}",
+    "金 = oro."
+   ],
+   [
+    "«pane e latte»: パン＿ ミルク",
+    "と",
+    "の",
+    "は",
+    "と unisce due nomi."
+   ],
+   [
+    "Domenica:",
+    "{日曜日|にちようび}",
+    "{月曜日|げつようび}",
+    "{土曜日|どようび}",
+    "日 = sole."
+   ],
+   [
+    "{土|つち} significa:",
+    "terra",
+    "albero",
+    "oro",
+    "土 = terra."
+   ]
+  ],
+  "mission": "Chiedi a Claude: «Che giorno era il 25 dicembre di quest'anno? Rispondi in giapponese» e leggi la risposta."
+ },
+ {
+  "id": "t2-c",
+  "tp": 2,
+  "check": true,
+  "t": "Verifica tappa 2",
+  "intro": "Una piccola lettura e domande su tutta la tappa. Serve l'80%.",
+  "read": {
+   "jp": [
+    "はじめまして。わたしは ユキです。",
+    "{日本人|にほんじん}です。{十九|じゅうきゅう}さいです。がくせいです。",
+    "これは わたしの {本|ほん}です。イタリアの {本|ほん}です。",
+    "あしたは {土曜日|どようび}です。やすみです。"
+   ],
+   "it": [
+    "Piacere. Sono Yuki.",
+    "Sono giapponese. Ho 19 anni. Sono una studentessa.",
+    "Questo è il mio libro. È un libro italiano.",
+    "Domani è sabato. È giorno libero."
+   ],
+   "q": [
+    [
+     "Quanti anni ha Yuki?",
+     "19",
+     "9",
+     "90"
+    ],
+    [
+     "Di dove è il libro?",
+     "Italia",
+     "Giappone",
+     "Non si sa"
+    ],
+    [
+     "Che giorno è domani?",
+     "sabato",
+     "domenica",
+     "venerdì"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t3-1",
+  "tp": 3,
+  "t": "Andare e venire",
+  "intro": "I primi verbi. In giapponese il verbo sta sempre alla fine della frase.",
+  "v": [
+   [
+    "{行|い}きます",
+    "andare"
+   ],
+   [
+    "{来|き}ます",
+    "venire"
+   ],
+   [
+    "かえります",
+    "tornare (a casa)"
+   ],
+   [
+    "がっこう",
+    "scuola"
+   ],
+   [
+    "えき",
+    "stazione"
+   ],
+   [
+    "うち",
+    "casa (mia)"
+   ],
+   [
+    "どこ",
+    "dove?"
+   ],
+   [
+    "スーパー",
+    "supermercato"
+   ]
+  ],
+  "kj": [
+   "行",
+   "来"
+  ],
+  "g": {
+   "t": "Luogo へ 行きます",
+   "h": "La forma in <b>～ます</b> è cortese e vale per presente e futuro: {行|い}きます = vado / andrò. La destinazione si segna con <b>へ</b> (si legge «e») o <b>に</b>. L'ora precisa si segna con <b>に</b>: {九時|くじ}に = alle nove.",
+   "ex": [
+    [
+     "あした {日本|にほん}へ {行|い}きます。",
+     "Domani vado in Giappone."
+    ],
+    [
+     "マルコさんは どこへ {行|い}きますか。",
+     "Marco, dove vai?",
+     "マルコさん/は/どこ/へ/{行|い}きます/か"
+    ],
+    [
+     "かいしゃへ {行|い}きます。",
+     "Vado in ufficio.",
+     "かいしゃ/へ/{行|い}きます"
+    ],
+    [
+     "たなかさんは あした {来|き}ます。",
+     "Il signor Tanaka viene domani."
+    ],
+    [
+     "{九時|くじ}に うちへ かえります。",
+     "Torno a casa alle nove."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "がっこう＿ {行|い}きます。",
+    "へ",
+    "を",
+    "の",
+    "Destinazione: へ (o に)."
+   ],
+   [
+    "{九時|くじ}＿ かえります。",
+    "に",
+    "へ",
+    "を",
+    "Ora precisa: に."
+   ],
+   [
+    "«Domani torno a casa»",
+    "あした うちへ かえります",
+    "あした うちへ {来|き}ます",
+    "うちへ あした かえりますか",
+    "かえります = tornare a casa propria."
+   ],
+   [
+    "Dove va il verbo?",
+    "alla fine",
+    "all'inizio",
+    "dopo il soggetto",
+    "Il verbo chiude sempre la frase."
+   ]
+  ],
+  "mission": "Racconta a Claude in modalità vocale dove vai domani: «あした … へ 行きます»."
+ },
+ {
+  "id": "t3-2",
+  "tp": 3,
+  "t": "Mangiare, bere, guardare: を",
+  "intro": "L'oggetto dell'azione si segna con を.",
+  "v": [
+   [
+    "{食|た}べます",
+    "mangiare"
+   ],
+   [
+    "{飲|の}みます",
+    "bere"
+   ],
+   [
+    "{見|み}ます",
+    "guardare, vedere"
+   ],
+   [
+    "よみます",
+    "leggere"
+   ],
+   [
+    "ききます",
+    "ascoltare"
+   ],
+   [
+    "ごはん",
+    "riso; pasto"
+   ],
+   [
+    "えいが",
+    "film"
+   ],
+   [
+    "おんがく",
+    "musica"
+   ]
+  ],
+  "kj": [
+   "食",
+   "飲",
+   "見"
+  ],
+  "g": {
+   "t": "Oggetto を verbo",
+   "h": "<b>を</b> (si legge «o») segna la cosa su cui cade l'azione: パンを {食|た}べます = mangio pane. <b>{何|なに}を</b> + verbo = «che cosa…?». Davanti a を, 何 si legge なに.",
+   "ex": [
+    [
+     "パンを {食|た}べます。",
+     "Mangio pane.",
+     "パン/を/{食|た}べます"
+    ],
+    [
+     "コーヒーを {飲|の}みます。",
+     "Bevo caffè."
+    ],
+    [
+     "テレビを {見|み}ます。",
+     "Guardo la TV."
+    ],
+    [
+     "まいにち まんがを よみます。",
+     "Ogni giorno leggo manga."
+    ],
+    [
+     "{何|なに}を {飲|の}みますか。",
+     "Cosa bevi?",
+     "{何|なに}/を/{飲|の}みます/か"
+    ],
+    [
+     "おんがくを ききます。",
+     "Ascolto musica."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "{水|みず}＿ {飲|の}みます。",
+    "を",
+    "へ",
+    "の",
+    "L'oggetto prende を."
+   ],
+   [
+    "«Guardo un film»",
+    "えいがを {見|み}ます",
+    "えいがを {飲|の}みます",
+    "えいがを かきます",
+    "見ます = guardare."
+   ],
+   [
+    "{何|なに}を {食|た}べますか。 Significa:",
+    "Cosa mangi?",
+    "Dove mangi?",
+    "Quando mangi?",
+    "何を = che cosa (oggetto)."
+   ],
+   [
+    "Come si legge を?",
+    "o",
+    "wo",
+    "wa",
+    "Come particella si pronuncia «o»."
+   ]
+  ],
+  "mission": "Scrivi a mano tre frasi su cosa mangi e bevi a colazione."
+ },
+ {
+  "id": "t3-3",
+  "tp": 3,
+  "t": "Passato e negativo",
+  "intro": "Con quattro finali dici tutto: faccio, non faccio, ho fatto, non ho fatto.",
+  "v": [
+   [
+    "{今日|きょう}",
+    "oggi"
+   ],
+   [
+    "{毎日|まいにち}",
+    "ogni giorno"
+   ],
+   [
+    "{今年|ことし}",
+    "quest'anno"
+   ],
+   [
+    "せんしゅう",
+    "la settimana scorsa"
+   ],
+   [
+    "らいしゅう",
+    "la settimana prossima"
+   ],
+   [
+    "べんきょうします",
+    "studiare"
+   ],
+   [
+    "{日本語|にほんご}",
+    "lingua giapponese"
+   ]
+  ],
+  "kj": [
+   "今",
+   "毎",
+   "年"
+  ],
+  "g": {
+   "t": "～ます ～ません ～ました ～ませんでした",
+   "h": "<b>{食|た}べます</b> mangio · <b>{食|た}べません</b> non mangio · <b>{食|た}べました</b> ho mangiato · <b>{食|た}べませんでした</b> non ho mangiato. Nota le letture speciali: <b>{今日|きょう}</b> e <b>{今年|ことし}</b> non si leggono kanji per kanji.",
+   "ex": [
+    [
+     "きのう えいがを {見|み}ました。",
+     "Ieri ho visto un film.",
+     "きのう/えいが/を/{見|み}ました"
+    ],
+    [
+     "{今日|きょう}は コーヒーを {飲|の}みません。",
+     "Oggi non bevo caffè."
+    ],
+    [
+     "きのう がっこうへ {行|い}きませんでした。",
+     "Ieri non sono andato a scuola."
+    ],
+    [
+     "{毎日|まいにち} {日本語|にほんご}を べんきょうします。",
+     "Ogni giorno studio giapponese."
+    ],
+    [
+     "{今年|ことし} {日本|にほん}へ {行|い}きます。",
+     "Quest'anno vado in Giappone."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "きのう パンを {食|た}べ＿。",
+    "ました",
+    "ます",
+    "ません",
+    "Ieri → passato: ました."
+   ],
+   [
+    "«Non ho bevuto»",
+    "{飲|の}みませんでした",
+    "{飲|の}みました",
+    "{飲|の}みません",
+    "Passato negativo: ませんでした."
+   ],
+   [
+    "{今日|きょう} si legge:",
+    "きょう",
+    "いまひ",
+    "こんにち",
+    "Lettura speciale: きょう."
+   ],
+   [
+    "{毎日|まいにち} significa:",
+    "ogni giorno",
+    "oggi",
+    "quest'anno",
+    "毎 = ogni."
+   ]
+  ],
+  "mission": "In modalità vocale racconta a Claude tre cose che hai fatto ieri e una che non hai fatto."
+ },
+ {
+  "id": "t3-4",
+  "tp": 3,
+  "t": "Dove e con cosa: で",
+  "intro": "で dice dove succede un'azione, oppure con che mezzo.",
+  "v": [
+   [
+    "{電車|でんしゃ}",
+    "treno"
+   ],
+   [
+    "{車|くるま}",
+    "automobile"
+   ],
+   [
+    "バス",
+    "autobus"
+   ],
+   [
+    "あるいて",
+    "a piedi"
+   ],
+   [
+    "レストラン",
+    "ristorante"
+   ],
+   [
+    "{店|みせ}",
+    "negozio, locale"
+   ],
+   [
+    "かいます",
+    "comprare"
+   ],
+   [
+    "～まで",
+    "fino a"
+   ]
+  ],
+  "kj": [
+   "車",
+   "電",
+   "店"
+  ],
+  "g": {
+   "t": "Luogo で, mezzo で",
+   "h": "<b>Luogo + で + azione</b>: レストランで {食|た}べます = mangio al ristorante. <b>Mezzo + で</b>: {電車|でんしゃ}で {行|い}きます = vado in treno. Attenzione: «a piedi» non usa で: <b>あるいて</b> {行|い}きます.",
+   "ex": [
+    [
+     "{電車|でんしゃ}で かいしゃへ {行|い}きます。",
+     "Vado in ufficio in treno.",
+     "{電車|でんしゃ}/で/かいしゃ/へ/{行|い}きます"
+    ],
+    [
+     "レストランで ばんごはんを {食|た}べました。",
+     "Ho cenato al ristorante."
+    ],
+    [
+     "うちで テレビを {見|み}ます。",
+     "Guardo la TV a casa.",
+     "うち/で/テレビ/を/{見|み}ます"
+    ],
+    [
+     "えきまで あるいて {行|い}きます。",
+     "Vado alla stazione a piedi."
+    ],
+    [
+     "その {店|みせ}で {何|なに}を かいましたか。",
+     "Cosa hai comprato in quel negozio?"
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "バス＿ {行|い}きます。",
+    "で",
+    "を",
+    "は",
+    "Mezzo di trasporto: で."
+   ],
+   [
+    "うち＿ {食|た}べます。",
+    "で",
+    "へ",
+    "を",
+    "Luogo dell'azione: で."
+   ],
+   [
+    "«Vado a piedi»",
+    "あるいて {行|い}きます",
+    "あしで {行|い}きます",
+    "あるくで {行|い}きます",
+    "A piedi = あるいて."
+   ],
+   [
+    "{電車|でんしゃ} significa:",
+    "treno",
+    "automobile",
+    "telefono",
+    "電 (elettricità) + 車 (veicolo)."
+   ]
+  ],
+  "mission": "Scrivi a mano come vai al lavoro: mezzo, luogo, a che ora."
+ },
+ {
+  "id": "t3-5",
+  "tp": 3,
+  "t": "Inviti: ～ませんか ～ましょう",
+  "intro": "Proporre qualcosa e accettare, o rifiutare con garbo.",
+  "v": [
+   [
+    "いっしょに",
+    "insieme"
+   ],
+   [
+    "{友|とも}だち",
+    "amico"
+   ],
+   [
+    "{会|あ}います",
+    "incontrare (qualcuno)"
+   ],
+   [
+    "{休|やす}み",
+    "giorno libero, pausa"
+   ],
+   [
+    "こうえん",
+    "parco"
+   ],
+   [
+    "さんぽ",
+    "passeggiata"
+   ],
+   [
+    "いいですね",
+    "bella idea!"
+   ]
+  ],
+  "kj": [
+   "休",
+   "友",
+   "会"
+  ],
+  "g": {
+   "t": "Invitare e accettare",
+   "h": "<b>～ませんか</b> = «ti va di…?»: è un invito gentile, anche se è una forma negativa. <b>～ましょう</b> = «facciamo…!». Per rifiutare non si dice «no»: si lascia la frase sospesa, <b>ちょっと…</b> («è un po'…»). La persona che incontri prende <b>に</b>: {友|とも}だちに {会|あ}います.",
+   "ex": [
+    [
+     "いっしょに えいがを {見|み}ませんか。",
+     "Ti va di guardare un film insieme?",
+     "いっしょに/えいが/を/{見|み}ません/か"
+    ],
+    [
+     "いいですね。{見|み}ましょう。",
+     "Bella idea, guardiamolo!"
+    ],
+    [
+     "{土曜日|どようび}は ちょっと…。",
+     "Sabato è un po'… (difficile)."
+    ],
+    [
+     "{休|やす}みの {日|ひ}に {友|とも}だちに {会|あ}います。",
+     "Nel giorno libero incontro un amico."
+    ],
+    [
+     "こうえんを さんぽしましょう。",
+     "Facciamo una passeggiata al parco."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "«Ti va di bere un caffè?»",
+    "コーヒーを {飲|の}みませんか",
+    "コーヒーを {飲|の}みません",
+    "コーヒーを {飲|の}みました",
+    "～ませんか = invito."
+   ],
+   [
+    "Rifiuti con garbo:",
+    "ちょっと…",
+    "いいえ、{行|い}きません",
+    "いいですね",
+    "In giapponese si rifiuta in modo indiretto."
+   ],
+   [
+    "{友|とも}だち＿ {会|あ}います。",
+    "に",
+    "を",
+    "で",
+    "Con 会います la persona prende に."
+   ],
+   [
+    "«Andiamo!»",
+    "{行|い}きましょう",
+    "{行|い}きませんか",
+    "{行|い}きました",
+    "～ましょう = facciamo."
+   ]
+  ],
+  "mission": "Proponi a Claude, in modalità vocale, di fare qualcosa insieme sabato. Chiedigli di rifiutare con garbo."
+ },
+ {
+  "id": "t3-6",
+  "tp": 3,
+  "t": "C'è, ci sono: あります います",
+  "intro": "Due verbi per «esserci»: uno per le cose, uno per gli esseri viventi.",
+  "v": [
+   [
+    "あります",
+    "esserci (cose)"
+   ],
+   [
+    "います",
+    "esserci (persone, animali)"
+   ],
+   [
+    "{上|うえ}",
+    "sopra"
+   ],
+   [
+    "{下|した}",
+    "sotto"
+   ],
+   [
+    "{中|なか}",
+    "dentro"
+   ],
+   [
+    "まえ",
+    "davanti"
+   ],
+   [
+    "となり",
+    "accanto"
+   ],
+   [
+    "つくえ",
+    "scrivania"
+   ],
+   [
+    "コンビニ",
+    "minimarket (konbini)"
+   ]
+  ],
+  "kj": [
+   "上",
+   "下",
+   "中"
+  ],
+  "g": {
+   "t": "Luogo に X が あります",
+   "h": "<b>あります</b> per oggetti e piante, <b>います</b> per persone e animali. Il luogo prende <b>に</b>, la cosa che c'è prende <b>が</b>. Le posizioni si costruiscono con の: <b>つくえの {上|うえ}</b> = sopra la scrivania.",
+   "ex": [
+    [
+     "つくえの {上|うえ}に {本|ほん}が あります。",
+     "Sulla scrivania c'è un libro.",
+     "つくえ/の/{上|うえ}/に/{本|ほん}/が/あります"
+    ],
+    [
+     "いすの {下|した}に ねこが います。",
+     "Sotto la sedia c'è un gatto."
+    ],
+    [
+     "かばんの {中|なか}に {何|なに}が ありますか。",
+     "Cosa c'è nella borsa?"
+    ],
+    [
+     "えきの まえに コンビニが あります。",
+     "Davanti alla stazione c'è un konbini."
+    ],
+    [
+     "こうえんに {子|こ}どもが います。",
+     "Nel parco ci sono dei bambini."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "ねこが ＿。",
+    "います",
+    "あります",
+    "です",
+    "Animale → います."
+   ],
+   [
+    "{本|ほん}が ＿。",
+    "あります",
+    "います",
+    "いきます",
+    "Oggetto → あります."
+   ],
+   [
+    "つくえの {上|うえ}＿ ペンが あります。",
+    "に",
+    "を",
+    "で",
+    "Dove si trova qualcosa: に."
+   ],
+   [
+    "{中|なか} significa:",
+    "dentro",
+    "sopra",
+    "sotto",
+    "中 = dentro, centro."
+   ]
+  ],
+  "mission": "Descrivi la tua scrivania a Claude: tre cose che ci sono sopra, e dove."
+ },
+ {
+  "id": "t3-7",
+  "tp": 3,
+  "t": "Aggettivi in い",
+  "intro": "Gli aggettivi giapponesi si coniugano come verbi. Iniziamo da quelli che finiscono in い.",
+  "v": [
+   [
+    "{大|おお}きい",
+    "grande"
+   ],
+   [
+    "{小|ちい}さい",
+    "piccolo"
+   ],
+   [
+    "{高|たか}い",
+    "alto; caro"
+   ],
+   [
+    "{安|やす}い",
+    "economico"
+   ],
+   [
+    "おいしい",
+    "buono (cibo)"
+   ],
+   [
+    "おもしろい",
+    "interessante, divertente"
+   ],
+   [
+    "さむい",
+    "freddo (clima)"
+   ],
+   [
+    "あつい",
+    "caldo (clima)"
+   ]
+  ],
+  "kj": [
+   "大",
+   "小",
+   "高",
+   "安"
+  ],
+  "g": {
+   "t": "Aggettivo い + です",
+   "h": "Davanti al nome vanno così come sono: <b>{大|おお}きい {車|くるま}</b>. Per il negativo: <b>い → くない</b> です: {高|たか}い → {高|たか}くないです. Eccezione da ricordare: <b>いい</b> (buono) → <b>よくない</b>.",
+   "ex": [
+    [
+     "この ラーメンは おいしいです。",
+     "Questo ramen è buono.",
+     "この/ラーメン/は/おいしい/です"
+    ],
+    [
+     "この かばんは {高|たか}くないです。",
+     "Questa borsa non è cara."
+    ],
+    [
+     "おもしろい まんがですね。",
+     "È un manga interessante, eh."
+    ],
+    [
+     "{今日|きょう}は さむいです。",
+     "Oggi fa freddo."
+    ],
+    [
+     "{小|ちい}さい ねこが います。",
+     "C'è un gatto piccolo."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "Negativo di {高|たか}い:",
+    "{高|たか}くないです",
+    "{高|たか}いじゃないです",
+    "{高|たか}いないです",
+    "い → くない."
+   ],
+   [
+    "Negativo di いい:",
+    "よくないです",
+    "いくないです",
+    "いいくないです",
+    "Eccezione: いい → よくない."
+   ],
+   [
+    "«una macchina grande»",
+    "{大|おお}きい {車|くるま}",
+    "{大|おお}きいの {車|くるま}",
+    "{大|おお}きな の {車|くるま}",
+    "L'aggettivo in い va direttamente davanti al nome."
+   ],
+   [
+    "{安|やす}い significa:",
+    "economico",
+    "caro",
+    "piccolo",
+    "安い = economico."
+   ]
+  ],
+  "mission": "Descrivi a Claude il tuo telefono e la tua città con quattro aggettivi."
+ },
+ {
+  "id": "t3-8",
+  "tp": 3,
+  "t": "Aggettivi in な e すき",
+  "intro": "Il secondo tipo di aggettivi, e come dire cosa ti piace.",
+  "v": [
+   [
+    "しずか",
+    "tranquillo"
+   ],
+   [
+    "きれい",
+    "bello; pulito"
+   ],
+   [
+    "{元気|げんき}",
+    "in forma, vivace"
+   ],
+   [
+    "ゆうめい",
+    "famoso"
+   ],
+   [
+    "すき",
+    "che piace"
+   ],
+   [
+    "きらい",
+    "che non piace"
+   ],
+   [
+    "じょうず",
+    "bravo (in qualcosa)"
+   ],
+   [
+    "{天気|てんき}",
+    "il tempo (meteo)"
+   ]
+  ],
+  "kj": [
+   "元",
+   "気",
+   "天"
+  ],
+  "g": {
+   "t": "Aggettivo な, e X が すきです",
+   "h": "Davanti al nome prendono <b>な</b>: しずかな まち. Il negativo è come per i nomi: <b>じゃ ありません</b>. Trappola: <b>きれい</b> finisce in い ma è un aggettivo な. Per i gusti: <b>X が すきです</b> = mi piace X.",
+   "ex": [
+    [
+     "この まちは しずかです。",
+     "Questa città è tranquilla."
+    ],
+    [
+     "きれいな {店|みせ}ですね。",
+     "È un bel negozio, eh.",
+     "きれい/な/{店|みせ}/です/ね"
+    ],
+    [
+     "{元気|げんき}ですか。",
+     "Come stai? (Stai bene?)"
+    ],
+    [
+     "わたしは まんがが すきです。",
+     "Mi piacciono i manga.",
+     "わたし/は/まんが/が/すき/です"
+    ],
+    [
+     "{天気|てんき}が いいです。",
+     "Il tempo è bello."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "しずか＿ まち",
+    "な",
+    "い",
+    "の",
+    "Aggettivo な davanti al nome: な."
+   ],
+   [
+    "Negativo di きれい:",
+    "きれいじゃ ありません",
+    "きれくないです",
+    "きれいくないです",
+    "きれい è un aggettivo な."
+   ],
+   [
+    "まんが＿ すきです。",
+    "が",
+    "を",
+    "で",
+    "Con すき si usa が."
+   ],
+   [
+    "{天気|てんき} significa:",
+    "il tempo (meteo)",
+    "il cielo",
+    "la salute",
+    "天 (cielo) + 気 (energia)."
+   ]
+  ],
+  "mission": "Di' a Claude cinque cose che ti piacciono e due che non ti piacciono (すき / きらい)."
+ },
+ {
+  "id": "t3-9",
+  "tp": 3,
+  "t": "Fare acquisti",
+  "intro": "Prezzi, numeri grandi e la frase più utile in un negozio.",
+  "v": [
+   [
+    "いくら",
+    "quanto (costa)?"
+   ],
+   [
+    "～{円|えん}",
+    "... yen"
+   ],
+   [
+    "{百|ひゃく}",
+    "cento"
+   ],
+   [
+    "{千|せん}",
+    "mille"
+   ],
+   [
+    "{一万|いちまん}",
+    "diecimila"
+   ],
+   [
+    "ください",
+    "mi dia, per favore"
+   ],
+   [
+    "ふくろ",
+    "sacchetto, busta"
+   ]
+  ],
+  "kj": [
+   "円",
+   "百",
+   "千",
+   "万"
+  ],
+  "g": {
+   "t": "いくらですか / ～を ください",
+   "h": "<b>いくらですか</b> = quanto costa? <b>X を ください</b> = mi dia X. Alcuni numeri cambiano suono: 300 = さん<b>び</b>ゃく, 600 = ろっ<b>ぴ</b>ゃく, 800 = はっ<b>ぴ</b>ゃく, 3000 = さん<b>ぜ</b>ん, 8000 = はっせん. 10.000 è un'unità a sé: <b>まん</b>.",
+   "ex": [
+    [
+     "これは いくらですか。",
+     "Quanto costa questo?",
+     "これ/は/いくら/です/か"
+    ],
+    [
+     "{三百円|さんびゃくえん}です。",
+     "Sono 300 yen."
+    ],
+    [
+     "この ペンを ください。",
+     "Mi dia questa penna, per favore.",
+     "この/ペン/を/ください"
+    ],
+    [
+     "{八千円|はっせんえん}は ちょっと {高|たか}いです。",
+     "8000 yen è un po' caro."
+    ],
+    [
+     "{一万円|いちまんえん}です。",
+     "Sono diecimila yen."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "300 si dice:",
+    "さんびゃく",
+    "さんひゃく",
+    "さんぴゃく",
+    "Dopo さん: びゃく."
+   ],
+   [
+    "600 si dice:",
+    "ろっぴゃく",
+    "ろくひゃく",
+    "ろくびゃく",
+    "ろく + ひゃく → ろっぴゃく."
+   ],
+   [
+    "3000 si dice:",
+    "さんぜん",
+    "さんせん",
+    "さんぜんん",
+    "Dopo さん: ぜん."
+   ],
+   [
+    "«Mi dia questo, per favore»",
+    "これを ください",
+    "これは ください",
+    "これで ください",
+    "X を ください."
+   ]
+  ],
+  "mission": "Gioca con Claude in modalità vocale: lui è il commesso di un konbini, tu compri tre cose e chiedi i prezzi."
+ },
+ {
+  "id": "t3-c",
+  "tp": 3,
+  "check": true,
+  "t": "Verifica tappa 3",
+  "intro": "Una giornata raccontata in giapponese, con domande. Serve l'80%.",
+  "read": {
+   "jp": [
+    "{毎日|まいにち} {電車|でんしゃ}で かいしゃへ {行|い}きます。",
+    "きのうは {土曜日|どようび}でした。{休|やす}みでした。",
+    "{友|とも}だちに {会|あ}いました。こうえんを さんぽしました。",
+    "{店|みせ}で ラーメンを {食|た}べました。とても おいしい ラーメンでした。",
+    "{今日|きょう}は {天気|てんき}が よくないです。うちで えいがを {見|み}ます。"
+   ],
+   "it": [
+    "Ogni giorno vado in ufficio in treno.",
+    "Ieri era sabato. Era giorno libero.",
+    "Ho incontrato un amico. Abbiamo passeggiato al parco.",
+    "Ho mangiato un ramen in un locale. Era un ramen buonissimo.",
+    "Oggi il tempo non è bello. Guardo un film a casa."
+   ],
+   "q": [
+    [
+     "Come va in ufficio?",
+     "in treno",
+     "in autobus",
+     "a piedi"
+    ],
+    [
+     "Cosa ha fatto ieri con l'amico?",
+     "una passeggiata al parco",
+     "un film",
+     "la spesa"
+    ],
+    [
+     "Cosa fa oggi?",
+     "guarda un film a casa",
+     "va al parco",
+     "va in ufficio"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t4-1",
+  "tp": 4,
+  "t": "La forma て (1)",
+  "intro": "La forma più utile del giapponese: serve per chiedere, collegare frasi, dire cosa stai facendo. Iniziamo dai verbi facili.",
+  "v": [
+   [
+    "{見|み}る",
+    "guardare (forma base)"
+   ],
+   [
+    "{食|た}べる",
+    "mangiare (forma base)"
+   ],
+   [
+    "おきる",
+    "alzarsi"
+   ],
+   [
+    "ねる",
+    "andare a dormire"
+   ],
+   [
+    "{出|で}る",
+    "uscire"
+   ],
+   [
+    "する",
+    "fare"
+   ],
+   [
+    "{来|く}る",
+    "venire (forma base)"
+   ],
+   [
+    "{出口|でぐち}",
+    "uscita"
+   ],
+   [
+    "{入口|いりぐち}",
+    "ingresso"
+   ]
+  ],
+  "kj": [
+   "出",
+   "入",
+   "口"
+  ],
+  "g": {
+   "t": "Verbi in る (gruppo 2) e irregolari",
+   "h": "Ogni verbo ha una <b>forma base</b> (quella del dizionario): {食|た}べます → <b>{食|た}べる</b>. I verbi del gruppo 2 fanno la forma て togliendo る: <b>{食|た}べる → {食|た}べて</b>, {見|み}る → {見|み}て. Gli irregolari: <b>する → して</b>, <b>{来|く}る → {来|き}て</b>. <b>Vて ください</b> = «per favore, fai…».",
+   "ex": [
+    [
+     "ちょっと {見|み}て ください。",
+     "Guarda un attimo, per favore.",
+     "ちょっと/{見|み}て/ください"
+    ],
+    [
+     "はやく ねて ください。",
+     "Vai a dormire presto, per favore."
+    ],
+    [
+     "ここに {来|き}て ください。",
+     "Vieni qui, per favore."
+    ],
+    [
+     "しずかに して ください。",
+     "Fate silenzio, per favore."
+    ],
+    [
+     "{出口|でぐち}は どこですか。",
+     "Dov'è l'uscita?"
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "Forma て di {食|た}べる:",
+    "{食|た}べて",
+    "{食|た}べって",
+    "{食|た}べいて",
+    "Gruppo 2: via る, più て."
+   ],
+   [
+    "Forma て di する:",
+    "して",
+    "すて",
+    "しって",
+    "Irregolare: して."
+   ],
+   [
+    "Forma て di {来|く}る:",
+    "{来|き}て",
+    "{来|く}て",
+    "{来|こ}て",
+    "Irregolare: きて."
+   ],
+   [
+    "{入口|いりぐち} significa:",
+    "ingresso",
+    "uscita",
+    "bocca",
+    "入 (entrare) + 口 (bocca, apertura)."
+   ]
+  ],
+  "mission": "Chiedi a Claude di darti cinque ordini gentili con ～てください e di' cosa significano."
+ },
+ {
+  "id": "t4-2",
+  "tp": 4,
+  "t": "La forma て (2)",
+  "intro": "I verbi del gruppo 1 cambiano in base all'ultima sillaba. Sembra difficile, ma sono solo cinque regole.",
+  "v": [
+   [
+    "{書|か}く",
+    "scrivere"
+   ],
+   [
+    "{読|よ}む",
+    "leggere"
+   ],
+   [
+    "{話|はな}す",
+    "parlare"
+   ],
+   [
+    "{行|い}く",
+    "andare"
+   ],
+   [
+    "まつ",
+    "aspettare"
+   ],
+   [
+    "{買|か}う",
+    "comprare"
+   ],
+   [
+    "あそぶ",
+    "divertirsi, giocare"
+   ],
+   [
+    "いそぐ",
+    "sbrigarsi"
+   ]
+  ],
+  "kj": [
+   "書",
+   "読",
+   "話"
+  ],
+  "g": {
+   "t": "Le regole del gruppo 1",
+   "h": "<b>う・つ・る → って</b>: {買|か}う → {買|か}って, まつ → まって<br><b>む・ぶ・ぬ → んで</b>: {読|よ}む → {読|よ}んで, あそぶ → あそんで<br><b>く → いて</b>: {書|か}く → {書|か}いて · <b>ぐ → いで</b>: いそぐ → いそいで<br><b>す → して</b>: {話|はな}す → {話|はな}して<br>Unica eccezione: <b>{行|い}く → {行|い}って</b>.",
+   "ex": [
+    [
+     "ここに なまえを {書|か}いて ください。",
+     "Scriva qui il nome, per favore.",
+     "ここ/に/なまえ/を/{書|か}いて/ください"
+    ],
+    [
+     "ゆっくり {話|はな}して ください。",
+     "Parli lentamente, per favore."
+    ],
+    [
+     "ちょっと まって ください。",
+     "Aspetti un attimo, per favore."
+    ],
+    [
+     "この {本|ほん}を {読|よ}んで ください。",
+     "Legga questo libro, per favore."
+    ],
+    [
+     "いそいで ください。",
+     "Si sbrighi, per favore."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "{読|よ}む →",
+    "{読|よ}んで",
+    "{読|よ}みて",
+    "{読|よ}って",
+    "む → んで."
+   ],
+   [
+    "{書|か}く →",
+    "{書|か}いて",
+    "{書|か}って",
+    "{書|か}きて",
+    "く → いて."
+   ],
+   [
+    "{行|い}く →",
+    "{行|い}って",
+    "{行|い}いて",
+    "{行|い}きて",
+    "Eccezione: いって."
+   ],
+   [
+    "{話|はな}す →",
+    "{話|はな}して",
+    "{話|はな}って",
+    "{話|はな}いて",
+    "す → して."
+   ],
+   [
+    "まつ →",
+    "まって",
+    "まちて",
+    "まんで",
+    "つ → って."
+   ]
+  ],
+  "mission": "Scrivi a mano la tabella delle regole e attaccala vicino alla scrivania per una settimana."
+ },
+ {
+  "id": "t4-3",
+  "tp": 4,
+  "t": "Sto facendo: ～ています",
+  "intro": "Forma て + います: azioni in corso e situazioni che durano.",
+  "v": [
+   [
+    "{学生|がくせい}",
+    "studente"
+   ],
+   [
+    "{先生|せんせい}",
+    "insegnante"
+   ],
+   [
+    "すんでいます",
+    "abitare"
+   ],
+   [
+    "はたらいています",
+    "lavorare"
+   ],
+   [
+    "けっこんしています",
+    "essere sposato"
+   ],
+   [
+    "{知|し}っています",
+    "sapere, conoscere"
+   ],
+   [
+    "いま",
+    "adesso"
+   ]
+  ],
+  "kj": [
+   "学",
+   "生",
+   "先"
+  ],
+  "g": {
+   "t": "Vて います",
+   "h": "Due usi: <b>azione in corso</b> (いま {本|ほん}を {読|よ}んでいます = sto leggendo un libro) e <b>stato che dura</b> (ミラノに すんでいます = abito a Milano; けっこんしています = sono sposato). Attenzione: «so» = <b>{知|し}っています</b>, ma «non so» = <b>{知|し}りません</b>.",
+   "ex": [
+    [
+     "いま {何|なに}を していますか。",
+     "Cosa stai facendo adesso?"
+    ],
+    [
+     "{本|ほん}を {読|よ}んでいます。",
+     "Sto leggendo un libro.",
+     "{本|ほん}/を/{読|よ}んで/います"
+    ],
+    [
+     "ミラノに すんでいます。",
+     "Abito a Milano."
+    ],
+    [
+     "まんがの {出版社|しゅっぱんしゃ}で はたらいています。",
+     "Lavoro presso un editore di manga."
+    ],
+    [
+     "たなかさんを {知|し}っていますか。",
+     "Conosci il signor Tanaka?"
+    ],
+    [
+     "いいえ、{知|し}りません。",
+     "No, non lo conosco."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "«Sto mangiando»",
+    "{食|た}べています",
+    "{食|た}べます",
+    "{食|た}べました",
+    "Azione in corso: ～ています."
+   ],
+   [
+    "«Non lo so»",
+    "{知|し}りません",
+    "{知|し}っていません",
+    "{知|し}りていません",
+    "Il negativo di 知っています è 知りません."
+   ],
+   [
+    "«Abito a Roma»",
+    "ローマに すんでいます",
+    "ローマで すみます",
+    "ローマを すんでいます",
+    "Stato che dura: すんでいます, luogo con に."
+   ],
+   [
+    "{先生|せんせい} significa:",
+    "insegnante",
+    "studente",
+    "scuola",
+    "先 (prima) + 生 (vita)."
+   ]
+  ],
+  "mission": "In modalità vocale di' a Claude dove abiti, dove lavori e cosa stai facendo in questo momento."
+ },
+ {
+  "id": "t4-4",
+  "tp": 4,
+  "t": "Posso? Non si può",
+  "intro": "Chiedere il permesso e capire i divieti: utilissimo in Giappone.",
+  "v": [
+   [
+    "しゃしんを とる",
+    "fare una foto"
+   ],
+   [
+    "すう",
+    "fumare (aspirare)"
+   ],
+   [
+    "{入|はい}る",
+    "entrare"
+   ],
+   [
+    "すわる",
+    "sedersi"
+   ],
+   [
+    "つかう",
+    "usare"
+   ],
+   [
+    "{外|そと}",
+    "fuori"
+   ],
+   [
+    "{手|て}",
+    "mano"
+   ],
+   [
+    "どうぞ",
+    "prego"
+   ]
+  ],
+  "kj": [
+   "手",
+   "外"
+  ],
+  "g": {
+   "t": "Vても いいですか / Vては いけません",
+   "h": "<b>Vて + も いいですか</b> = «posso…?». Risposte: <b>はい、どうぞ</b> / <b>すみません、ちょっと…</b>. <b>Vて + は いけません</b> = «non si deve». Trappola: <b>{入|はい}る</b> finisce in -iru ma è del gruppo 1: {入|はい}って.",
+   "ex": [
+    [
+     "しゃしんを とっても いいですか。",
+     "Posso fare una foto?",
+     "しゃしん/を/とって/も/いいです/か"
+    ],
+    [
+     "はい、どうぞ。",
+     "Sì, prego."
+    ],
+    [
+     "ここで たばこを すっては いけません。",
+     "Qui non si fuma."
+    ],
+    [
+     "{入|はい}っても いいですか。",
+     "Posso entrare?"
+    ],
+    [
+     "{外|そと}で あそんでも いいです。",
+     "Puoi giocare fuori."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "とる →",
+    "とって",
+    "とりて",
+    "とんで",
+    "る (gruppo 1) → って."
+   ],
+   [
+    "{入|はい}る →",
+    "{入|はい}って",
+    "{入|はい}て",
+    "{入|はい}りて",
+    "入る è del gruppo 1."
+   ],
+   [
+    "«Posso sedermi?»",
+    "すわっても いいですか",
+    "すわっては いけません",
+    "すわって ください",
+    "～てもいいですか = posso?"
+   ],
+   [
+    "«Qui non si fanno foto»",
+    "ここで しゃしんを とっては いけません",
+    "ここで しゃしんを とっても いいです",
+    "ここで しゃしんを とりましょう",
+    "～てはいけません = divieto."
+   ]
+  ],
+  "mission": "Chiedi a Claude di interpretare un custode di un tempio: chiedigli il permesso per tre cose."
+ },
+ {
+  "id": "t4-5",
+  "tp": 4,
+  "t": "Collegare le azioni",
+  "intro": "Con la forma て colleghi più azioni in sequenza, e più aggettivi.",
+  "v": [
+   [
+    "{朝|あさ}",
+    "mattina"
+   ],
+   [
+    "{昼|ひる}",
+    "mezzogiorno"
+   ],
+   [
+    "{夜|よる}",
+    "sera, notte"
+   ],
+   [
+    "{朝|あさ}ごはん",
+    "colazione"
+   ],
+   [
+    "{昼|ひる}ごはん",
+    "pranzo"
+   ],
+   [
+    "ばんごはん",
+    "cena"
+   ],
+   [
+    "シャワーを あびる",
+    "fare la doccia"
+   ],
+   [
+    "それから",
+    "e poi"
+   ]
+  ],
+  "kj": [
+   "朝",
+   "昼",
+   "夜"
+  ],
+  "g": {
+   "t": "Vて、Vて、V",
+   "h": "<b>Vて、V</b> = «faccio A e poi B»: il tempo (presente o passato) lo decide l'ultimo verbo. Anche gli aggettivi si collegano: <b>い → くて</b> ({安|やす}くて おいしい = economico e buono), <b>な e nomi → で</b> (しずかで きれい = tranquillo e bello).",
+   "ex": [
+    [
+     "{朝|あさ} おきて、シャワーを あびます。",
+     "La mattina mi alzo e faccio la doccia."
+    ],
+    [
+     "うちへ かえって、ばんごはんを {食|た}べて、ねました。",
+     "Sono tornato a casa, ho cenato e sono andato a dormire."
+    ],
+    [
+     "この {店|みせ}は {安|やす}くて おいしいです。",
+     "Questo locale è economico e buono.",
+     "この/{店|みせ}/は/{安|やす}くて/おいしい/です"
+    ],
+    [
+     "まちは しずかで きれいです。",
+     "La città è tranquilla e bella."
+    ],
+    [
+     "{昼|ひる}ごはんを {食|た}べて、それから コーヒーを {飲|の}みました。",
+     "Ho pranzato, e poi ho bevuto un caffè."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "{安|やす}い + おいしい",
+    "{安|やす}くて おいしい",
+    "{安|やす}いで おいしい",
+    "{安|やす}いて おいしい",
+    "い → くて."
+   ],
+   [
+    "しずか + きれい",
+    "しずかで きれい",
+    "しずかくて きれい",
+    "しずかな きれい",
+    "な → で."
+   ],
+   [
+    "うちへ かえって、ねました。 Quando?",
+    "ieri (passato)",
+    "adesso",
+    "domani",
+    "Il tempo lo decide l'ultimo verbo: ねました."
+   ],
+   [
+    "{夜|よる} significa:",
+    "sera, notte",
+    "mattina",
+    "mezzogiorno",
+    "夜 = notte."
+   ]
+  ],
+  "mission": "Racconta la tua giornata di ieri a Claude in tre frasi collegate con la forma て."
+ },
+ {
+  "id": "t4-6",
+  "tp": 4,
+  "t": "Com'è stato? Aggettivi al passato",
+  "intro": "Raccontare com'era: il viaggio, il film, il tempo.",
+  "v": [
+   [
+    "たのしい",
+    "divertente, piacevole"
+   ],
+   [
+    "つまらない",
+    "noioso"
+   ],
+   [
+    "{新|あたら}しい",
+    "nuovo"
+   ],
+   [
+    "{古|ふる}い",
+    "vecchio"
+   ],
+   [
+    "{雨|あめ}",
+    "pioggia"
+   ],
+   [
+    "いそがしい",
+    "impegnato"
+   ],
+   [
+    "かんたん",
+    "facile"
+   ],
+   [
+    "りょこう",
+    "viaggio"
+   ]
+  ],
+  "kj": [
+   "雨",
+   "新",
+   "古"
+  ],
+  "g": {
+   "t": "～かったです / ～でした",
+   "h": "Aggettivi in い: <b>い → かった</b>です (たのしかったです), negativo <b>くなかった</b>です. <b>いい → よかった</b>. Aggettivi in な e nomi: <b>でした</b> / <b>じゃ ありませんでした</b>.",
+   "ex": [
+    [
+     "りょこうは たのしかったです。",
+     "Il viaggio è stato divertente.",
+     "りょこう/は/たのしかった/です"
+    ],
+    [
+     "きのうは {雨|あめ}でした。",
+     "Ieri pioveva."
+    ],
+    [
+     "えいがは おもしろくなかったです。",
+     "Il film non era interessante."
+    ],
+    [
+     "しけんは かんたんでした。",
+     "L'esame era facile."
+    ],
+    [
+     "{天気|てんき}が よかったです。",
+     "Il tempo era bello."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "Passato di たのしい:",
+    "たのしかったです",
+    "たのしいでした",
+    "たのしでした",
+    "い → かった."
+   ],
+   [
+    "Passato di いい:",
+    "よかったです",
+    "いかったです",
+    "いいでした",
+    "いい → よかった."
+   ],
+   [
+    "Passato di ひま (な):",
+    "ひまでした",
+    "ひまかったです",
+    "ひまくなかったです",
+    "Aggettivo な → でした."
+   ],
+   [
+    "{古|ふる}い significa:",
+    "vecchio",
+    "nuovo",
+    "piccolo",
+    "古い = vecchio."
+   ]
+  ],
+  "mission": "Racconta a Claude l'ultima vacanza con almeno tre aggettivi al passato."
+ },
+ {
+  "id": "t4-7",
+  "tp": 4,
+  "t": "Voglio: ～たい",
+  "intro": "Dire cosa vuoi fare: la frase che userai di più pianificando il viaggio.",
+  "v": [
+   [
+    "{日本語|にほんご}",
+    "lingua giapponese"
+   ],
+   [
+    "{外国|がいこく}",
+    "estero, paese straniero"
+   ],
+   [
+    "{山|やま}",
+    "montagna"
+   ],
+   [
+    "のぼる",
+    "salire, scalare"
+   ],
+   [
+    "おんせん",
+    "terme"
+   ],
+   [
+    "かいもの",
+    "shopping"
+   ],
+   [
+    "なにも",
+    "(con negativo) niente"
+   ]
+  ],
+  "kj": [
+   "国",
+   "語",
+   "山"
+  ],
+  "g": {
+   "t": "V(ます) + たいです",
+   "h": "Togli <b>ます</b> e aggiungi <b>たいです</b>: {行|い}きます → <b>{行|い}きたいです</b> = voglio andare. Negativo: <b>たくないです</b>. Si usa per sé stessi o per chiedere all'altro (～たいですか); per una terza persona servono altre forme, più avanti.",
+   "ex": [
+    [
+     "{日本|にほん}へ {行|い}きたいです。",
+     "Voglio andare in Giappone.",
+     "{日本|にほん}/へ/{行|い}きたい/です"
+    ],
+    [
+     "ふじさんに のぼりたいです。",
+     "Voglio scalare il monte Fuji."
+    ],
+    [
+     "ラーメンが {食|た}べたいです。",
+     "Voglio mangiare un ramen."
+    ],
+    [
+     "{今日|きょう}は なにも したくないです。",
+     "Oggi non voglio fare niente."
+    ],
+    [
+     "{日本語|にほんご}が {上手|じょうず}に なりたいです。",
+     "Voglio diventare bravo in giapponese."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "{行|い}きます → «voglio andare»",
+    "{行|い}きたいです",
+    "{行|い}くたいです",
+    "{行|い}きますたい",
+    "Radice in ます + たい."
+   ],
+   [
+    "«Non voglio mangiare»",
+    "{食|た}べたくないです",
+    "{食|た}べたいじゃないです",
+    "{食|た}べないたいです",
+    "たい si comporta come un aggettivo い: たくない."
+   ],
+   [
+    "«Voglio andare alle terme»",
+    "おんせんに {行|い}きたいです",
+    "おんせんを {行|い}きたいです",
+    "おんせんで {行|い}きたいです",
+    "Destinazione: に o へ."
+   ],
+   [
+    "{日本語|にほんご} significa:",
+    "lingua giapponese",
+    "Giappone",
+    "giapponese (persona)",
+    "語 = lingua."
+   ]
+  ],
+  "mission": "Fai a Claude la lista di cinque cose che vuoi fare in Giappone, con ～たいです."
+ },
+ {
+  "id": "t4-8",
+  "tp": 4,
+  "t": "Hobby e capacità: こと",
+  "intro": "Con こと un verbo diventa un nome: «il leggere», «lo scrivere». Kanji perfetti per un letterer: frase, carattere, disegno.",
+  "v": [
+   [
+    "しゅみ",
+    "hobby"
+   ],
+   [
+    "{絵|え}",
+    "disegno, quadro"
+   ],
+   [
+    "かく",
+    "disegnare; scrivere"
+   ],
+   [
+    "{文字|もじ}",
+    "carattere, lettera"
+   ],
+   [
+    "できる",
+    "sapere fare, potere"
+   ],
+   [
+    "うたう",
+    "cantare"
+   ],
+   [
+    "りょうり",
+    "cucina, cucinare"
+   ],
+   [
+    "むずかしい",
+    "difficile"
+   ]
+  ],
+  "kj": [
+   "文",
+   "字",
+   "絵"
+  ],
+  "g": {
+   "t": "V(base) + こと",
+   "h": "<b>Verbo base + こと</b> = «il fare»: <b>しゅみは まんがを {読|よ}む ことです</b> = il mio hobby è leggere manga. <b>V + ことが できます</b> = so / posso fare. Con un nome basta <b>Nが できます</b>: ピアノが できます.",
+   "ex": [
+    [
+     "しゅみは まんがを {読|よ}む ことです。",
+     "Il mio hobby è leggere manga."
+    ],
+    [
+     "{絵|え}を かく ことが すきです。",
+     "Mi piace disegnare.",
+     "{絵|え}/を/かく/こと/が/すき/です"
+    ],
+    [
+     "{日本語|にほんご}を {話|はな}す ことが できます。",
+     "So parlare giapponese."
+    ],
+    [
+     "ピアノが できますか。",
+     "Sai suonare il pianoforte?"
+    ],
+    [
+     "{文字|もじ}を きれいに {書|か}く ことは むずかしいです。",
+     "Scrivere bene i caratteri è difficile."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "«Il mio hobby è leggere»",
+    "しゅみは {読|よ}む ことです",
+    "しゅみは {読|よ}みます ことです",
+    "しゅみは {読|よ}んで ことです",
+    "Davanti a こと va la forma base."
+   ],
+   [
+    "«So cucinare»",
+    "りょうりが できます",
+    "りょうりを できます",
+    "りょうりで できます",
+    "Con できます si usa が."
+   ],
+   [
+    "{文字|もじ} significa:",
+    "carattere, lettera",
+    "disegno",
+    "libro",
+    "文 + 字: scrittura e carattere."
+   ],
+   [
+    "{絵|え} significa:",
+    "disegno",
+    "scrittura",
+    "colore",
+    "絵 = disegno, quadro."
+   ]
+  ],
+  "mission": "Spiega a Claude in giapponese il tuo lavoro: «まんがの {文字|もじ}を かく ことが しごとです»."
+ },
+ {
+  "id": "t4-c",
+  "tp": 4,
+  "check": true,
+  "t": "Verifica tappa 4",
+  "intro": "Un racconto con la forma て e i desideri. Serve l'80%.",
+  "read": {
+   "jp": [
+    "わたしは ミラノに すんでいます。しごとは まんがの {文字|もじ}を かく ことです。",
+    "{朝|あさ} おきて、コーヒーを {飲|の}んで、しごとを します。",
+    "せんしゅう {新|あたら}しい まんがを {読|よ}みました。とても おもしろかったです。",
+    "らいねん {日本|にほん}へ {行|い}きたいです。{東京|とうきょう}で まんがの {店|みせ}を {見|み}たいです。"
+   ],
+   "it": [
+    "Abito a Milano. Il mio lavoro è scrivere i testi dei manga.",
+    "La mattina mi alzo, bevo un caffè e lavoro.",
+    "La settimana scorsa ho letto un manga nuovo. Era molto interessante.",
+    "L'anno prossimo voglio andare in Giappone. A Tokyo voglio vedere i negozi di manga."
+   ],
+   "q": [
+    [
+     "Dove abita?",
+     "a Milano",
+     "a Tokyo",
+     "a Roma"
+    ],
+    [
+     "Com'era il manga nuovo?",
+     "molto interessante",
+     "noioso",
+     "difficile"
+    ],
+    [
+     "Cosa vuole vedere a Tokyo?",
+     "i negozi di manga",
+     "il monte Fuji",
+     "i templi"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "t5-1",
+  "tp": 5,
+  "t": "La forma ない",
+  "intro": "La forma negativa piana: serve da sola tra amici, e dentro molte strutture.",
+  "v": [
+   [
+    "{言|い}う",
+    "dire"
+   ],
+   [
+    "{買|か}う",
+    "comprare"
+   ],
+   [
+    "{帰|かえ}る",
+    "tornare"
+   ],
+   [
+    "わすれる",
+    "dimenticare"
+   ],
+   [
+    "しんぱいする",
+    "preoccuparsi"
+   ],
+   [
+    "ある",
+    "esserci (cose)"
+   ]
+  ],
+  "kj": [
+   "言",
+   "買",
+   "帰"
+  ],
+  "g": {
+   "t": "Verbo → ない",
+   "h": "Gruppo 1: l'ultima sillaba passa dalla «u» alla «a» + ない: {書|か}く → {書|か}かない, {読|よ}む → {読|よ}まない. Attenzione: <b>う → わない</b> ({買|か}う → {買|か}わない). Gruppo 2: via る + ない ({食|た}べない). Irregolari: <b>しない</b>, <b>{来|こ}ない</b>. E <b>ある → ない</b>. <b>Vないで ください</b> = per favore non…",
+   "ex": [
+    [
+     "ここで たばこを すわないで ください。",
+     "Per favore, non fumate qui."
+    ],
+    [
+     "しんぱい しないで ください。",
+     "Non si preoccupi.",
+     "しんぱい/しないで/ください"
+    ],
+    [
+     "わすれないで ください。",
+     "Non dimenticare, per favore."
+    ],
+    [
+     "{何|なに}も {言|い}わないで ください。",
+     "Per favore, non dire niente."
+    ],
+    [
+     "{今日|きょう}は {帰|かえ}らない。",
+     "(tra amici) Oggi non torno."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "{買|か}う →",
+    "{買|か}わない",
+    "{買|か}あない",
+    "{買|か}ない",
+    "う → わない."
+   ],
+   [
+    "{来|く}る →",
+    "{来|こ}ない",
+    "{来|き}ない",
+    "{来|く}ない",
+    "Irregolare: こない."
+   ],
+   [
+    "ある →",
+    "ない",
+    "あらない",
+    "あない",
+    "Il negativo di ある è semplicemente ない."
+   ],
+   [
+    "{帰|かえ}る (gruppo 1) →",
+    "{帰|かえ}らない",
+    "{帰|かえ}ない",
+    "{帰|かえ}りない",
+    "帰る è del gruppo 1: る → らない."
+   ]
+  ],
+  "mission": "Chiedi a Claude cinque divieti tipici in Giappone, formulati con ～ないでください."
+ },
+ {
+  "id": "t5-2",
+  "tp": 5,
+  "t": "La forma た ed esperienze",
+  "intro": "La forma た è il passato piano: si forma come la forma て, ma con た. E serve per raccontare le esperienze.",
+  "v": [
+   [
+    "{午前|ごぜん}",
+    "mattina (a.m.)"
+   ],
+   [
+    "{午後|ごご}",
+    "pomeriggio (p.m.)"
+   ],
+   [
+    "{前|まえ}",
+    "davanti; prima"
+   ],
+   [
+    "{後|あと}",
+    "dopo"
+   ],
+   [
+    "いっかい",
+    "una volta"
+   ],
+   [
+    "すし",
+    "sushi"
+   ]
+  ],
+  "kj": [
+   "前",
+   "後",
+   "午"
+  ],
+  "g": {
+   "t": "Vた ことが あります",
+   "h": "Prendi la forma て e cambia て→た, で→だ: {読|よ}んで → <b>{読|よ}んだ</b>, {行|い}って → <b>{行|い}った</b>. <b>Vた ことが あります</b> = «ho già fatto (almeno una volta)». <b>Vた {後|あと}で</b> = dopo aver fatto.",
+   "ex": [
+    [
+     "{日本|にほん}へ {行|い}った ことが ありますか。",
+     "Sei mai stato in Giappone?",
+     "{日本|にほん}/へ/{行|い}った/こと/が/あります/か"
+    ],
+    [
+     "すしを {食|た}べた ことが あります。",
+     "Ho già mangiato il sushi."
+    ],
+    [
+     "{前|まえ}に いっかい {見|み}た ことが あります。",
+     "L'ho già visto una volta, tempo fa."
+    ],
+    [
+     "ごはんを {食|た}べた {後|あと}で、さんぽします。",
+     "Dopo aver mangiato faccio una passeggiata."
+    ],
+    [
+     "{午後|ごご} {三時|さんじ}に {会|あ}いましょう。",
+     "Vediamoci alle tre del pomeriggio."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "{読|よ}む → forma た",
+    "{読|よ}んだ",
+    "{読|よ}みた",
+    "{読|よ}った",
+    "Come la forma て: んで → んだ."
+   ],
+   [
+    "{行|い}く → forma た",
+    "{行|い}った",
+    "{行|い}いた",
+    "{行|い}きた",
+    "Eccezione come per la forma て."
+   ],
+   [
+    "«Sono già stato in Giappone»",
+    "{日本|にほん}へ {行|い}った ことが あります",
+    "{日本|にほん}へ {行|い}く ことが あります",
+    "{日本|にほん}へ {行|い}きました ことが あります",
+    "Esperienza: Vた + ことがあります."
+   ],
+   [
+    "{午後|ごご} significa:",
+    "pomeriggio",
+    "mattina",
+    "mezzanotte",
+    "午 (mezzogiorno) + 後 (dopo)."
+   ]
+  ],
+  "mission": "Chiedi a Claude: «日本へ 行った ことが ありますか» e fatti fare la stessa domanda su tre esperienze."
+ },
+ {
+  "id": "t5-3",
+  "tp": 5,
+  "t": "Lo stile piano",
+  "intro": "Come parlano gli amici tra loro: niente です/ます.",
+  "v": [
+   [
+    "うん",
+    "sì (informale)"
+   ],
+   [
+    "ううん",
+    "no (informale)"
+   ],
+   [
+    "{知|し}る",
+    "sapere"
+   ],
+   [
+    "{少|すこ}し",
+    "un po'"
+   ],
+   [
+    "{多|おお}い",
+    "tanti, molto"
+   ],
+   [
+    "ひま",
+    "libero (di tempo)"
+   ],
+   [
+    "～よ",
+    "(fine frase) te lo dico io"
+   ]
+  ],
+  "kj": [
+   "知",
+   "少",
+   "多"
+  ],
+  "g": {
+   "t": "Forme piane",
+   "h": "{食|た}べます → <b>{食|た}べる</b> · {食|た}べません → <b>{食|た}べない</b> · {食|た}べました → <b>{食|た}べた</b> · {食|た}べませんでした → <b>{食|た}べなかった</b>. です → <b>だ</b> (spesso sparisce). Le domande si fanno con l'intonazione, senza か. Usalo solo con amici e familiari!",
+   "ex": [
+    [
+     "あした {何|なに} する？",
+     "Cosa fai domani?",
+     "あした/{何|なに}/する"
+    ],
+    [
+     "きのう {何|なに} {食|た}べた？",
+     "Cosa hai mangiato ieri?"
+    ],
+    [
+     "ラーメン。おいしかった！",
+     "Un ramen. Era buonissimo!"
+    ],
+    [
+     "{今日|きょう} ひま？",
+     "Sei libero oggi?"
+    ],
+    [
+     "うん、ひまだよ。",
+     "Sì, sono libero."
+    ],
+    [
+     "{少|すこ}し つかれた。",
+     "Sono un po' stanco."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "{食|た}べません (piano):",
+    "{食|た}べない",
+    "{食|た}べぬ",
+    "{食|た}べないです",
+    "ません → ない."
+   ],
+   [
+    "{行|い}きました (piano):",
+    "{行|い}った",
+    "{行|い}きた",
+    "{行|い}いた",
+    "ました → forma た."
+   ],
+   [
+    "{見|み}ませんでした (piano):",
+    "{見|み}なかった",
+    "{見|み}ないでした",
+    "{見|み}なかったです",
+    "ませんでした → なかった."
+   ],
+   [
+    "Con chi usi lo stile piano?",
+    "amici e familiari",
+    "clienti",
+    "sconosciuti",
+    "Con gli altri resta cortese."
+   ]
+  ],
+  "mission": "Chiedi a Claude di parlarti in stile piano, come un amico, per cinque minuti in modalità vocale."
+ },
+ {
+  "id": "t5-4",
+  "tp": 5,
+  "t": "Penso che: ～と思います",
+  "intro": "Esprimere opinioni e supposizioni.",
+  "v": [
+   [
+    "{思|おも}う",
+    "pensare"
+   ],
+   [
+    "{明日|あした}",
+    "domani"
+   ],
+   [
+    "{心|こころ}",
+    "cuore, animo"
+   ],
+   [
+    "たぶん",
+    "probabilmente"
+   ],
+   [
+    "ほんとう",
+    "vero"
+   ],
+   [
+    "だいじょうぶ",
+    "va bene, tutto a posto"
+   ]
+  ],
+  "kj": [
+   "思",
+   "明",
+   "心"
+  ],
+  "g": {
+   "t": "Frase piana + と思います",
+   "h": "Metti la frase in forma piana e aggiungi <b>と{思|おも}います</b>: あしたは さむいと{思|おも}います = penso che domani faccia freddo. Con nomi e aggettivi な serve <b>だ</b>: {雨|あめ}<b>だ</b>と{思|おも}います. Nota: <b>{明日|あした}</b> è una lettura speciale.",
+   "ex": [
+    [
+     "{明日|あした}は {雨|あめ}だと {思|おも}います。",
+     "Penso che domani piova.",
+     "{明日|あした}/は/{雨|あめ}/だ/と/{思|おも}います"
+    ],
+    [
+     "この まんがは おもしろいと {思|おも}います。",
+     "Penso che questo manga sia interessante."
+    ],
+    [
+     "たなかさんは {来|こ}ないと {思|おも}います。",
+     "Penso che il signor Tanaka non verrà."
+    ],
+    [
+     "{日本語|にほんご}は むずかしいと {思|おも}いますか。",
+     "Pensi che il giapponese sia difficile?"
+    ],
+    [
+     "たぶん だいじょうぶだと {思|おも}います。",
+     "Penso che probabilmente vada tutto bene."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "{雨|あめ}＿ と{思|おも}います",
+    "だ",
+    "です",
+    "の",
+    "Nome + だ + と思います."
+   ],
+   [
+    "«Penso che sia interessante»",
+    "おもしろいと {思|おも}います",
+    "おもしろいだと {思|おも}います",
+    "おもしろいですと {思|おも}います",
+    "Con gli aggettivi い non serve だ."
+   ],
+   [
+    "«Penso che non verrà»",
+    "{来|こ}ないと {思|おも}います",
+    "{来|き}ませんと {思|おも}います",
+    "{来|く}るないと {思|おも}います",
+    "Prima di と思います: forma piana."
+   ],
+   [
+    "{明日|あした} si legge:",
+    "あした",
+    "めいにち",
+    "あかるいひ",
+    "Lettura speciale."
+   ]
+  ],
+  "mission": "Dai a Claude la tua opinione su tre manga o film, con ～と思います."
+ },
+ {
+  "id": "t5-5",
+  "tp": 5,
+  "t": "Quando: ～とき e le stagioni",
+  "intro": "とき collega una situazione a un'altra. E i quattro kanji delle stagioni.",
+  "v": [
+   [
+    "{春|はる}",
+    "primavera"
+   ],
+   [
+    "{夏|なつ}",
+    "estate"
+   ],
+   [
+    "{秋|あき}",
+    "autunno"
+   ],
+   [
+    "{冬|ふゆ}",
+    "inverno"
+   ],
+   [
+    "とき",
+    "quando, momento"
+   ],
+   [
+    "{子|こ}ども",
+    "bambino"
+   ],
+   [
+    "さくら",
+    "ciliegio in fiore"
+   ]
+  ],
+  "kj": [
+   "春",
+   "夏",
+   "秋",
+   "冬"
+  ],
+  "g": {
+   "t": "～とき",
+   "h": "Davanti a <b>とき</b> va la forma piana: {日本|にほん}へ {行|い}く とき. Aggettivi い così come sono (さむい とき), aggettivi な con <b>な</b> (ひまな とき), nomi con <b>の</b> ({子|こ}どもの とき). <b>が</b> tra due frasi = «ma».",
+   "ex": [
+    [
+     "{子|こ}どもの とき、まんがを たくさん {読|よ}みました。",
+     "Da bambino leggevo tantissimi manga."
+    ],
+    [
+     "ひまな とき、{何|なに}を しますか。",
+     "Cosa fai quando sei libero?",
+     "ひま/な/とき/{何|なに}/を/します/か"
+    ],
+    [
+     "さむい とき、おんせんに {入|はい}りたいです。",
+     "Quando fa freddo voglio fare un bagno alle terme."
+    ],
+    [
+     "{春|はる}は さくらが きれいです。",
+     "In primavera i ciliegi sono bellissimi."
+    ],
+    [
+     "{夏|なつ}は あついですが、{冬|ふゆ}は さむいです。",
+     "L'estate è calda, ma l'inverno è freddo."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "ひま＿ とき",
+    "な",
+    "の",
+    "だ",
+    "Aggettivo な + な + とき."
+   ],
+   [
+    "{子|こ}ども＿ とき",
+    "の",
+    "な",
+    "だ",
+    "Nome + の + とき."
+   ],
+   [
+    "{秋|あき} significa:",
+    "autunno",
+    "estate",
+    "inverno",
+    "秋 = autunno."
+   ],
+   [
+    "あついですが、… Il が qui significa:",
+    "ma",
+    "e",
+    "perché",
+    "が tra due frasi = ma."
+   ]
+  ],
+  "mission": "Racconta a Claude la tua stagione preferita e cosa facevi da bambino in quella stagione."
+ },
+ {
+  "id": "t5-6",
+  "tp": 5,
+  "t": "Confronti: より いちばん",
+  "intro": "Più grande di, quale preferisci, il migliore.",
+  "v": [
+   [
+    "{東京|とうきょう}",
+    "Tokyo"
+   ],
+   [
+    "{東|ひがし}",
+    "est"
+   ],
+   [
+    "{西|にし}",
+    "ovest"
+   ],
+   [
+    "～より",
+    "rispetto a, più di"
+   ],
+   [
+    "どちら",
+    "quale (tra due)?"
+   ],
+   [
+    "～の ほう",
+    "il/la ... (dei due)"
+   ],
+   [
+    "いちばん",
+    "il più"
+   ]
+  ],
+  "kj": [
+   "東",
+   "西",
+   "京"
+  ],
+  "g": {
+   "t": "Confrontare",
+   "h": "<b>A は B より</b> agg = A è più agg di B. <b>A と B と どちらが</b> agg ですか = tra A e B, quale è più…? Risposta: <b>A の ほうが</b> agg です. Superlativo: <b>X の {中|なか}で Y が いちばん</b> agg です.",
+   "ex": [
+    [
+     "{東京|とうきょう}は ミラノより {大|おお}きいです。",
+     "Tokyo è più grande di Milano.",
+     "{東京|とうきょう}/は/ミラノ/より/{大|おお}きい/です"
+    ],
+    [
+     "コーヒーと おちゃと どちらが すきですか。",
+     "Ti piace di più il caffè o il tè?"
+    ],
+    [
+     "おちゃの ほうが すきです。",
+     "Preferisco il tè."
+    ],
+    [
+     "{日本|にほん}の たべものの {中|なか}で {何|なに}が いちばん すきですか。",
+     "Tra i cibi giapponesi, quale ti piace di più?"
+    ],
+    [
+     "すしが いちばん すきです。",
+     "Il sushi è quello che mi piace di più."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "{東京|とうきょう}は ローマ＿ {大|おお}きいです。",
+    "より",
+    "ほう",
+    "いちばん",
+    "より = rispetto a."
+   ],
+   [
+    "«Preferisco il tè»",
+    "おちゃの ほうが すきです",
+    "おちゃより すきです",
+    "おちゃが いちばんです",
+    "A の ほうが = A (dei due)."
+   ],
+   [
+    "«Quale dei due?»",
+    "どちら",
+    "どこ",
+    "だれ",
+    "どちら = quale tra due."
+   ],
+   [
+    "{東|ひがし} significa:",
+    "est",
+    "ovest",
+    "capitale",
+    "東 = est (come in 東京, «capitale dell'est»)."
+   ]
+  ],
+  "mission": "Confronta con Claude due città che conosci e chiedigli quale preferisce."
+ },
+ {
+  "id": "t5-7",
+  "tp": 5,
+  "t": "Perché: ～から",
+  "intro": "Dare spiegazioni e motivi.",
+  "v": [
+   [
+    "どうして",
+    "perché?"
+   ],
+   [
+    "～から",
+    "perché, dato che"
+   ],
+   [
+    "{有名|ゆうめい}",
+    "famoso"
+   ],
+   [
+    "{学校|がっこう}",
+    "scuola"
+   ],
+   [
+    "{名前|なまえ}",
+    "nome"
+   ],
+   [
+    "べんきょう",
+    "studio"
+   ]
+  ],
+  "kj": [
+   "名",
+   "有",
+   "校"
+  ],
+  "g": {
+   "t": "Frase + から",
+   "h": "<b>Motivo + から</b> = «perché, dato che»: va <b>dopo</b> il motivo, non prima come in italiano. {高|たか}いですから、{買|か}いません = siccome è caro, non lo compro. Domanda: <b>どうして</b> ～ですか.",
+   "ex": [
+    [
+     "どうして {日本語|にほんご}を べんきょうしますか。",
+     "Perché studi giapponese?"
+    ],
+    [
+     "まんがが すきですから。",
+     "Perché mi piacciono i manga.",
+     "まんが/が/すき/です/から"
+    ],
+    [
+     "{雨|あめ}ですから、うちに います。",
+     "Siccome piove, resto a casa."
+    ],
+    [
+     "{高|たか}いですから、{買|か}いません。",
+     "È caro, quindi non lo compro."
+    ],
+    [
+     "ここは {有名|ゆうめい}な {学校|がっこう}です。",
+     "Questa è una scuola famosa."
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "«Perché?»",
+    "どうして",
+    "どこ",
+    "どれ",
+    "どうして = perché."
+   ],
+   [
+    "Dove va から?",
+    "dopo il motivo",
+    "prima del motivo",
+    "all'inizio della frase",
+    "Motivo + から."
+   ],
+   [
+    "«Siccome piove, non esco»",
+    "{雨|あめ}ですから、{出|で}かけません",
+    "{雨|あめ}から ですから、{出|で}かけません",
+    "から {雨|あめ}です、{出|で}かけません",
+    "Prima il motivo, poi から."
+   ],
+   [
+    "{有名|ゆうめい} significa:",
+    "famoso",
+    "nome",
+    "scuola",
+    "有 + 名."
+   ]
+  ],
+  "mission": "Spiega a Claude tre motivi per cui vuoi imparare il giapponese, con ～から."
+ },
+ {
+  "id": "t5-8",
+  "tp": 5,
+  "t": "Consigli: ～ほうが いい",
+  "intro": "Dare e capire consigli. L'ultima lezione prima del traguardo N5.",
+  "v": [
+   [
+    "{早|はや}く",
+    "presto"
+   ],
+   [
+    "{体|からだ}",
+    "corpo"
+   ],
+   [
+    "{力|ちから}",
+    "forza"
+   ],
+   [
+    "くすり",
+    "medicina"
+   ],
+   [
+    "むり",
+    "troppo; impossibile"
+   ],
+   [
+    "{気|き}を つける",
+    "fare attenzione"
+   ]
+  ],
+  "kj": [
+   "早",
+   "体",
+   "力"
+  ],
+  "g": {
+   "t": "Vた ほうが いいです",
+   "h": "<b>Vた ほうが いいです</b> = «faresti meglio a…». <b>Vない ほうが いいです</b> = «meglio non…». Nota: per il consiglio positivo si usa la forma <b>た</b>, anche se si parla del futuro.",
+   "ex": [
+    [
+     "{早|はや}く ねた ほうが いいですよ。",
+     "Faresti meglio ad andare a letto presto.",
+     "{早|はや}く/ねた/ほう/が/いいです/よ"
+    ],
+    [
+     "くすりを {飲|の}んだ ほうが いいです。",
+     "Faresti meglio a prendere la medicina."
+    ],
+    [
+     "むりを しない ほうが いいです。",
+     "Meglio non strafare."
+    ],
+    [
+     "{体|からだ}に {気|き}を つけて ください。",
+     "Abbi cura di te."
+    ],
+    [
+     "{力|ちから}が ありますね。",
+     "Sei forte, eh!"
+    ]
+   ]
+  },
+  "ch": [
+   [
+    "«Meglio non bere»",
+    "{飲|の}まない ほうが いいです",
+    "{飲|の}んだ ほうが いいです",
+    "{飲|の}む ほうが いいです",
+    "Consiglio negativo: Vない ほうが いい."
+   ],
+   [
+    "«Faresti meglio a riposare»",
+    "{休|やす}んだ ほうが いいです",
+    "{休|やす}む ほうが いいです",
+    "{休|やす}みます ほうが いいです",
+    "Consiglio positivo: forma た."
+   ],
+   [
+    "{体|からだ}に {気|き}を つけて ください significa:",
+    "Abbi cura di te",
+    "Fai attenzione alla strada",
+    "Mangia di più",
+    "È un saluto affettuoso."
+   ],
+   [
+    "{早|はや}く significa:",
+    "presto",
+    "tardi",
+    "forte",
+    "早い = presto."
+   ]
+  ],
+  "mission": "Chiedi a Claude tre consigli per il tuo viaggio in Giappone e rispondi a ciascuno."
+ },
+ {
+  "id": "t5-c",
+  "tp": 5,
+  "check": true,
+  "t": "Verifica finale N5",
+  "intro": "L'ultima verifica: una lettura più lunga. Se la superi hai le basi del livello N5!",
+  "read": {
+   "jp": [
+    "わたしは {子|こ}どもの とき、まんがが だいすきでした。",
+    "いまの しごとは まんがの {文字|もじ}を かく ことです。",
+    "{日本|にほん}へ {行|い}った ことが ありませんが、らいねんの {春|はる}に {行|い}きたいです。",
+    "さくらが いちばん きれいな ときですから。",
+    "{友|とも}だちは「{東京|とうきょう}より {京都|きょうと}の ほうが いい」と {言|い}いました。",
+    "わたしは {東京|とうきょう}と {京都|きょうと}に {行|い}きたいと {思|おも}います。"
+   ],
+   "it": [
+    "Da bambino adoravo i manga.",
+    "Adesso il mio lavoro è scrivere i testi dei manga.",
+    "Non sono mai stato in Giappone, ma voglio andarci la primavera prossima.",
+    "Perché è il periodo in cui i ciliegi sono più belli.",
+    "Un amico ha detto: «Kyoto è meglio di Tokyo».",
+    "Io penso di voler andare a Tokyo e a Kyoto."
+   ],
+   "q": [
+    [
+     "È già stato in Giappone?",
+     "no, mai",
+     "sì, una volta",
+     "sì, molte volte"
+    ],
+    [
+     "Perché vuole andarci in primavera?",
+     "per i ciliegi",
+     "perché fa caldo",
+     "per lavoro"
+    ],
+    [
+     "Cosa pensa di Tokyo e Kyoto?",
+     "vuole visitarle entrambe",
+     "preferisce Tokyo",
+     "preferisce Kyoto"
+    ]
+   ]
+  }
+ }
+]

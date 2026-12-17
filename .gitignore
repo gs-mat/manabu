@@ -1,0 +1,8 @@
+node_modules
+dist
+dev-dist
+
+# restano solo sul PC
+specifiche-chat
+kakikata-originale
+CLAUDE.md

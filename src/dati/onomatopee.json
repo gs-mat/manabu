@@ -1,0 +1,177 @@
+[
+ {
+  "k": "ドキドキ",
+  "m": "battito del cuore",
+  "u": "emozione, ansia, innamoramento"
+ },
+ {
+  "k": "ワクワク",
+  "m": "trepidazione",
+  "u": "entusiasmo per qualcosa che sta per succedere"
+ },
+ {
+  "k": "ニコニコ",
+  "m": "sorriso",
+  "u": "personaggio che sorride sereno"
+ },
+ {
+  "k": "イライラ",
+  "m": "irritazione",
+  "u": "nervosismo, impazienza"
+ },
+ {
+  "k": "キラキラ",
+  "m": "scintillio",
+  "u": "occhi che brillano, oggetti luccicanti"
+ },
+ {
+  "k": "シーン",
+  "m": "silenzio",
+  "u": "silenzio imbarazzato o teso: è il suono del niente"
+ },
+ {
+  "k": "ゴゴゴ",
+  "m": "tensione minacciosa",
+  "u": "aura opprimente prima di uno scontro"
+ },
+ {
+  "k": "ザワザワ",
+  "m": "brusio",
+  "u": "folla che mormora, inquietudine"
+ },
+ {
+  "k": "ドーン",
+  "m": "impatto, boato",
+  "u": "esplosioni, entrate in scena d'effetto"
+ },
+ {
+  "k": "バーン",
+  "m": "colpo secco",
+  "u": "porta sbattuta, sparo, rivelazione"
+ },
+ {
+  "k": "ガーン",
+  "m": "shock",
+  "u": "delusione improvvisa, notizia terribile"
+ },
+ {
+  "k": "ピカッ",
+  "m": "lampo",
+  "u": "bagliore improvviso, idea geniale"
+ },
+ {
+  "k": "ガタッ",
+  "m": "urto",
+  "u": "sedia spostata di scatto, oggetto che sbatte"
+ },
+ {
+  "k": "ビクッ",
+  "m": "sobbalzo",
+  "u": "spavento improvviso"
+ },
+ {
+  "k": "ゴロゴロ",
+  "m": "rotolare; tuono",
+  "u": "tuono lontano, rotolare, poltrire"
+ },
+ {
+  "k": "ザーザー",
+  "m": "pioggia battente",
+  "u": "acquazzone"
+ },
+ {
+  "k": "ポタポタ",
+  "m": "gocciolio",
+  "u": "gocce che cadono"
+ },
+ {
+  "k": "フワフワ",
+  "m": "morbido, soffice",
+  "u": "nuvole, capelli, cose leggere"
+ },
+ {
+  "k": "パチパチ",
+  "m": "applauso; crepitio",
+  "u": "battere le mani, fuoco che scoppietta"
+ },
+ {
+  "k": "ペコペコ",
+  "m": "fame; inchinarsi",
+  "u": "pancia vuota, inchini ripetuti"
+ },
+ {
+  "k": "ニヤニヤ",
+  "m": "ghigno",
+  "u": "sorrisetto malizioso"
+ },
+ {
+  "k": "コソコソ",
+  "m": "di nascosto",
+  "u": "muoversi o parlare furtivamente"
+ },
+ {
+  "k": "ジー",
+  "m": "fissare",
+  "u": "sguardo insistente"
+ },
+ {
+  "k": "ギュッ",
+  "m": "stretta",
+  "u": "abbraccio forte, pugno serrato"
+ },
+ {
+  "k": "サッ",
+  "m": "movimento rapido",
+  "u": "gesto veloce, sparire di colpo"
+ },
+ {
+  "k": "ヒュー",
+  "m": "fischio, vento",
+  "u": "vento che soffia, qualcosa che vola"
+ },
+ {
+  "k": "ズキズキ",
+  "m": "dolore pulsante",
+  "u": "mal di testa, ferita"
+ },
+ {
+  "k": "ボロボロ",
+  "m": "a pezzi",
+  "u": "oggetti distrutti, lacrime a goccioloni"
+ },
+ {
+  "k": "カチッ",
+  "m": "clic",
+  "u": "interruttore, serratura"
+ },
+ {
+  "k": "ゴクッ",
+  "m": "deglutire",
+  "u": "deglutire per tensione o sete"
+ },
+ {
+  "k": "ワンワン",
+  "m": "bau bau",
+  "u": "cane che abbaia"
+ },
+ {
+  "k": "ニャー",
+  "m": "miao",
+  "u": "gatto"
+ },
+ {
+  "k": "どきどき",
+  "m": "battito del cuore (morbido)",
+  "u": "in hiragana l'effetto è più delicato: tipico degli shōjo"
+ },
+ {
+  "k": "ふわふわ",
+  "m": "soffice (morbido)",
+  "u": "versione dolce, in hiragana"
+ },
+ {
+  "k": "きらきら",
+  "m": "scintillio (delicato)",
+  "u": "versione dolce, in hiragana"
+ }
+]
