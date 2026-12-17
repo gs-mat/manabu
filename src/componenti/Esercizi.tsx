@@ -135,6 +135,6 @@ export function DettatoEs({ es, rispondi }: P<'dettato'>) {
   const testa = <div className="dettato"><div className="fila stretta">{siSente() && <Ascolta t={es.k} />}<p>{vede ? <>{es.m} · <b>{romaji(es.k)}</b></> : 'Ascolta e scrivi'} <small>{k}{ora?.sm && ' · piccolo'}</small></p></div>
     <div className="caselle jp">{segni.map((s, j) => <span key={j} className={(s.sm ? 'sm ' : '') + (j < i ? fatti[j] ? 'si' : 'no' : j === i ? 'ora' : '')}>{j < i || (j === i && esito) ? s.c : ''}</span>)}</div></div>;
   if (!ora) return <div className="scrittura">{testa}</div>;
-  return <><Scrittura key={i} segno={ora} modo="memoria" testa={testa} onEsito={e => { pratica(ora.c, e.ok, e.voto, false, e.errore); setEsito(e); if (e.ok) setTimeout(() => prossimo(e), 650); }} />
-    {esito && !esito.ok && <Fondo><p className="nota">{esito.dettaglio}</p><button className="btn pieno" onClick={() => prossimo(esito)}>Continua</button></Fondo>}</>;
+  return <><Scrittura key={i} segno={ora} modo="memoria" testa={testa} onEsito={e => { pratica(ora.c, e.ok, e.voto, false, e.errore); setEsito(e); }} />
+    {esito && <Fondo><p className={'nota ' + (esito.ok ? 'si' : 'no')}><b>{titoloScrittura(esito)}</b> {esito.dettaglio}</p><button className="btn pieno" onClick={() => prossimo(esito)}>Continua</button></Fondo>}</>;
 }

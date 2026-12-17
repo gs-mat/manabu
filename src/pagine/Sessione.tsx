@@ -10,23 +10,22 @@ import type { Esercizio } from '../tipi';
 export function PaginaSessione({ posto }: { posto: Posto }) {
   const ses = useStato(s => s.sessioni[posto]), { rispondi, avanti, concludi } = useStato.getState();
   const vibra = useStato(s => s.imp.vibra), [risp, setRisp] = useState<Risposta | null>(null), [fine, setFine] = useState<SessioneViva | null>(null);
-  const timer = useRef<ReturnType<typeof setTimeout>>(undefined), prossimo = useRef<HTMLButtonElement>(null);
+  const prossimo = useRef<HTMLButtonElement>(null);
   const finita = !!ses && ses.i >= ses.esercizi.length;
   useEffect(() => { if (finita && ses) { setFine(ses); concludi(posto); } }, [finita]);
   useEffect(() => { if (!ses && !fine) sostituisci(''); }, []);
-  useEffect(() => () => { clearTimeout(timer.current); zitto(); }, []);
+  useEffect(() => () => zitto(), []);
   useEffect(() => { if (risp) prossimo.current?.focus({ preventScroll: true }); }, [risp]);
 
   if (fine) return <Riepilogo s={fine} />;
   if (!ses || finita) return null;
   const es = ses.esercizi[ses.i];
-  const vaiAvanti = () => { clearTimeout(timer.current); zitto(); setRisp(null); avanti(posto); };
+  const vaiAvanti = () => { zitto(); setRisp(null); avanti(posto); };
   const registra = (r: Risposta) => {
     rispondi(posto, es, r.ok, { voto: r.voto, srs: r.srs, errore: r.errore });
     if (vibra) navigator.vibrate?.(r.ok ? 12 : [30, 50, 30]);
     if (r.subito) return vaiAvanti();
     setRisp(r);
-    if (r.ok && es.tipo === 'scrivi' && !r.extra) timer.current = setTimeout(vaiAvanti, 1300);
   };
   return <div className="sessione">
     <header><button className="tondo" aria-label="Esci e continua dopo" onClick={() => vai(ses.ritorno)}><X /></button><Barra v={ses.i / ses.esercizi.length} /><span>{es.tipo === 'info' ? '' : es.passo}</span></header>

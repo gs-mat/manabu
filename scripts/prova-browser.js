@@ -22,7 +22,7 @@ window.pilota = async (posto, pErr = 0, fermaSu = () => false) => {
     else if (e.tipo === 'scelta') document.querySelectorAll('.opzioni button')[e.opzioni.findIndex(o => sb ? !o.ok : o.ok)].click();
     else if (e.tipo === 'ordina') { for (const t of e.tessere) { [...document.querySelectorAll('.tessere button:not(:disabled)')].find(b => b.textContent === t.replace(/\{([^|]+)\|([^}]+)\}/g, '$1$2')).click(); await W(15); } B('Verifica').click(); }
     else if (e.tipo === 'scheda') { document.querySelector('.carta').click(); await W(25); B(sb ? 'No' : 'Sì').click(); await W(25); continue; }
-    else if (e.tipo === 'dettato') for (const c of e.k) { await traccia(c); await W(25); B('Verifica').click(); await W(720); }
+    else if (e.tipo === 'dettato') for (const c of e.k) { await traccia(c); await W(25); B('Verifica').click(); await W(40); B('Continua').click(); await W(40); }
     else { document.querySelector('.fondo .btn.pieno').click(); await W(30); continue; }
     await W(30); const av = document.querySelector('.esito .btn'); if (!av) return { BLOCCO: e, conta, vista: document.body.innerText.slice(0, 300) }; av.click(); await W(30);
   }
